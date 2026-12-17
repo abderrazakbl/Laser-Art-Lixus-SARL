@@ -243,6 +243,11 @@
       } catch (error) { notify(error.message, true); }
     }
 
+  if (/\.github\.io$/i.test(location.hostname) || new URLSearchParams(location.search).has('static')) {
+    showLogin('Cette version du site est hébergée sur GitHub Pages (fichiers statiques) : l’administration, les fichiers clients et le suivi nécessitent le serveur Python (voir README → Render, ou start-server.bat en local).');
+    $('#loginForm').querySelectorAll('input, button').forEach(element => element.disabled = true);
+    return;
+  }
   api('/api/admin/session').then(status => {
     if (status.authenticated) showDashboard();
     else showLogin(status.configured ? '' : 'Définissez ADMIN_PASSWORD et SESSION_SECRET dans l’environnement du serveur pour activer l’accès admin.');

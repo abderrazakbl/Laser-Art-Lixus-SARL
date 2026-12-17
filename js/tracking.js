@@ -31,6 +31,7 @@
 
   async function lookup(root, reference) {
     const result = root.querySelector('#trackingResult');
+    if (App.staticHost) { result.innerHTML = `<p class="tracking-error">${App.esc(App.t('d.trackStatic'))}</p>`; return; }
     result.innerHTML = `<p class="muted">${App.t('c.loading')}</p>`;
     try {
       const response = await fetch(`/api/quotes/${encodeURIComponent(reference)}`);

@@ -16,6 +16,8 @@
   ];
 
   const App = {
+    // Static hosting (GitHub Pages): no Python server, so no uploads, quote tracking or admin.
+    staticHost: /\.github\.io$/i.test(location.hostname) || new URLSearchParams(location.search).has('static'),
     lang: 'fr',
     theme: 'dark',
     site: null,
@@ -413,6 +415,7 @@
   };
 
   /* ---------- header / footer ---------- */
+  const navPages = () => PAGES.filter(p => !(App.staticHost && p.id === 'tracking'));
   function renderChrome() {
     const site = App.site;
     const header = document.getElementById('site-header');
@@ -421,7 +424,7 @@
         <div class="nav-inner">
           <a class="logo" href="index.html"><span class="logo-mark">◆</span>${App.esc(site.name)}</a>
           <nav class="nav-links" id="navLinks">
-            ${PAGES.map(p => `<a href="${p.href}" class="${App.page === p.id || (App.page === 'product' && p.id === 'catalogue') ? 'active' : ''}">${App.t(p.key)}</a>`).join('')}
+            ${navPages().map(p => `<a href="${p.href}" class="${App.page === p.id || (App.page === 'product' && p.id === 'catalogue') ? 'active' : ''}">${App.t(p.key)}</a>`).join('')}
           </nav>
           <div class="nav-right">
             <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to light theme" title="Switch theme">${App.theme === 'dark' ? '<span aria-hidden="true">☼</span>' : '<span aria-hidden="true">◐</span>'}</button>
@@ -450,7 +453,7 @@
           </div>
           <div>
             <h4>${App.t('f.links')}</h4>
-            ${PAGES.map(p => `<a href="${p.href}">${App.t(p.key)}</a>`).join('')}
+            ${navPages().map(p => `<a href="${p.href}">${App.t(p.key)}</a>`).join('')}
           </div>
           <div>
             <h4>${App.t('f.contact')}</h4>

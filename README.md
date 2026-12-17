@@ -108,7 +108,7 @@ git push -u origin main
 
 Free-plan limits (fine for a test, not for production): the service sleeps after ~15 min without visitors (first visit then takes ~1 min), and the disk is temporary — **uploaded files, quotes, and price changes made in the admin page are lost on every restart or redeploy**. To keep admin price changes, copy them into `data/products.json` and push. For production use a paid plan with a persistent disk (`APP_DATA_DIR` on that disk) or a VPS.
 
-**Alternative: GitHub Pages (static only).** Settings → Pages → deploy from `main` / root. Catalogue, configurators, sketcher, CAD preview and WhatsApp sending work; the admin page, file uploads and quote tracking do **not** (no Python server). The quote still goes out on WhatsApp, asking the client to attach the files there.
+**Alternative: GitHub Pages (free, static only).** Settings → Pages → Source "Deploy from a branch" → your branch / `(root)`. Catalogue, configurators, sketcher, CAD preview and WhatsApp sending work. The site detects `*.github.io` automatically (static mode, also forced with `?static`): no upload attempt, the quote message asks the client to attach the files in WhatsApp, the "Suivi" menu link is hidden, and the tracking and admin pages explain that they need the Python server. `.nojekyll` tells Pages to serve the files as they are.
 
 ### Production checklist
 HTTPS; `ADMIN_PASSWORD` (long, unique), `SESSION_SECRET` (long random), `APP_COOKIE_SECURE=1`; a persistent, backed-up `APP_DATA_DIR` kept out of public backups; behind a reverse proxy start uvicorn with `--proxy-headers` so rate limits see real visitor IPs; replace the sample prices, reviews and figures (`data/site.json` → `stats`, `reviews`) with real ones.

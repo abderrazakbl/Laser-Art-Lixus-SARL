@@ -653,16 +653,19 @@
       send.disabled = true;
       const label = send.innerHTML;
       send.textContent = App.t('d.uploading');
-      const uploaded = await uploadPendingFiles();
+      // On static hosting there is no server: files go in the WhatsApp chat instead.
+      const uploaded = App.staticHost ? !S.files.length : await uploadPendingFiles();
       filesUploadFailed = !uploaded;
       const message = buildMessage(false);
       if (waWindow) waWindow.location.href = App.waLink(message);
       else App.openWhatsApp(message);
-      rememberQuoteReference(ref);
-      saveQuoteRequest().catch(error => console.warn(error));
+      if (!App.staticHost) {
+        rememberQuoteReference(ref);
+        saveQuoteRequest().catch(error => console.warn(error));
+      }
       send.disabled = false;
       send.innerHTML = label;
-      if (!uploaded) toast(App.t('d.uploadFailedSend'));
+      if (!uploaded) toast(App.t(App.staticHost ? 'd.staticAttach' : 'd.uploadFailedSend'));
       render();
     };
   }
@@ -815,11 +818,11 @@
     if (S.plan === 'yes') {
       L.push(`📎 *${t('wa.plan')}:* ${S.files.length} ${t('wa.filesToSend')}`);
       S.files.forEach(f => L.push(`   - ${f.name}${f.reference ? ` — ${t('d.fileRef')} ${f.reference}` : ''}`));
-      if (filesUploadFailed) L.push(`   ⚠️ ${t('d.uploadFailedMsg')}`);
+      if (filesUploadFailed) L.push(`   ⚠️ ${t(App.staticHost ? 'd.staticAttachMsg' : 'd.uploadFailedMsg')}`);
     } else {
       L.push(`📎 *${t('wa.plan')}:* ${t('d.noPlan')}`);
       S.files.forEach(f => L.push(`   - ${f.name}${f.reference ? ` — ${t('d.fileRef')} ${f.reference}` : ''}`));
-      if (filesUploadFailed && S.files.length) L.push(`   ⚠️ ${t('d.uploadFailedMsg')}`);
+      if (filesUploadFailed && S.files.length) L.push(`   ⚠️ ${t(App.staticHost ? 'd.staticAttachMsg' : 'd.uploadFailedMsg')}`);
     }
     if (S.description) L.push('', `📝 ${S.description}`);
     quoteParts().forEach((part, index) => {
