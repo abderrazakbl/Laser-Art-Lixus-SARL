@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Contact — Laser ART Lixus</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-title-key="ct.title">
+<header class="site-header" id="site-header"></header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <h1 data-i18n="ct.title"></h1>
+      <p data-i18n="ct.sub"></p>
+    </div>
+  </section>
+
+  <section class="container">
+    <div class="contact-grid">
+      <div>
+        <div class="info-list" id="info"></div>
+        <div style="display:flex;gap:10px;margin-top:16px;flex-wrap:wrap">
+          <a class="btn btn-wa" id="chatBtn" target="_blank" rel="noopener"></a>
+          <a class="btn btn-ghost" id="callBtn"></a>
+        </div>
+      </div>
+
+      <form class="card" id="contactForm" novalidate>
+        <h2 style="font-size:1.2rem;margin-bottom:18px" data-i18n="ct.formTitle"></h2>
+        <div class="form-grid">
+          <label class="field"><span><span data-i18n="o.name"></span> *</span><input name="name" required autocomplete="name"></label>
+          <label class="field"><span><span data-i18n="o.phone"></span> *</span><input name="phone" type="tel" required autocomplete="tel" dir="ltr"></label>
+          <label class="field"><span data-i18n="o.city"></span><input name="city" autocomplete="address-level2"></label>
+          <label class="field"><span data-i18n="ct.subject"></span>
+            <select name="subject">
+              <option value="ct.subj1" data-i18n="ct.subj1"></option>
+              <option value="ct.subj2" data-i18n="ct.subj2"></option>
+              <option value="ct.subj3" data-i18n="ct.subj3"></option>
+              <option value="ct.subj4" data-i18n="ct.subj4"></option>
+            </select>
+          </label>
+          <label class="field full"><span><span data-i18n="ct.message"></span> *</span><textarea name="message" rows="6" required></textarea></label>
+        </div>
+        <button type="submit" class="btn btn-wa btn-block" style="margin-top:18px" id="sendBtn"></button>
+      </form>
+    </div>
+
+    <h2 style="margin-top:48px;font-size:1.4rem" data-i18n="ct.findUs"></h2>
+    <div class="map" id="map"></div>
+  </section>
+</main>
+
+<footer class="site-footer" id="site-footer"></footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/common.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>

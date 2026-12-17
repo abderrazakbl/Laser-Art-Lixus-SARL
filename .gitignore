@@ -1,0 +1,38 @@
+# --- Secrets & private data (never commit) ---
+.env
+.env.*
+*.env
+admin.env
+cnc-private/
+*-private/
+*.sqlite
+*.sqlite3
+*.db
+uploads/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# --- Local test files & old prototype ---
+_preview_check.dxf
+*.dxf
+*.step
+*.stp
+*.dwg
+MetalPro CNC*.html
+products.json.tmp
+*.tmp
+*.log
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+.claude/
+Thumbs.db
+desktop.ini
+.DS_Store

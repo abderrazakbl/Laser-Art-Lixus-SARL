@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Laser ART Lixus</title>
+<meta name="description" content="Découpe laser, pliage et usinage CNC sur mesure. Prix instantané et commande sur WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header" id="site-header"></header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="badge" data-i18n="home.badge"></span>
+          <h1 data-i18n-html="home.title"></h1>
+          <p class="lead" data-i18n="home.sub"></p>
+          <div class="hero-actions">
+            <a href="catalogue.html" class="btn btn-primary"><span data-i18n="home.btnCatalogue"></span></a>
+            <a href="devis.html" class="btn btn-ghost"><span data-i18n="home.btnDevis"></span></a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="sheet">
+            <svg viewBox="0 0 400 340">
+              <defs>
+                <pattern id="sheetGrain" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 6 6 0" stroke="#ffffff08"/></pattern>
+              </defs>
+              <rect width="400" height="340" fill="url(#sheetGrain)"/>
+              <path id="cutPath" class="cut-path" pathLength="1400"
+                d="M90 70 H250 Q270 70 270 90 V140 H310 Q330 140 330 160 V250 Q330 270 310 270 H90 Q70 270 70 250 V90 Q70 70 90 70 Z
+                   M120 120 m-18 0 a18 18 0 1 0 36 0 a18 18 0 1 0 -36 0
+                   M280 220 m-14 0 a14 14 0 1 0 28 0 a14 14 0 1 0 -28 0
+                   M140 200 h80 v30 h-80 Z"/>
+              <circle r="5" class="laser-dot">
+                <animateMotion dur="6s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.7;1" calcMode="linear"><mpath href="#cutPath"/></animateMotion>
+              </circle>
+            </svg>
+          </div>
+          <div class="float-card a"><b>±0,1 mm</b><span data-i18n="p.tolerance"></span></div>
+          <div class="float-card b"><b id="heroFrom">—</b><span data-i18n="c.from"></span></div>
+        </div>
+      </div>
+      <div class="stats" id="stats"></div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <div><div class="eyebrow">CNC</div><h2 data-i18n="home.servicesTitle"></h2><p data-i18n="home.servicesSub"></p></div>
+      </div>
+      <div class="grid-3" id="services"></div>
+    </div>
+  </section>
+
+  <!-- FEATURED -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="section-head reveal">
+        <div><h2 data-i18n="home.featuredTitle"></h2><p data-i18n="home.featuredSub"></p></div>
+        <a href="catalogue.html" class="btn btn-ghost btn-sm"><span data-i18n="home.seeAll"></span> <span id="arrowIco" class="ico-arrow" style="display:inline-flex"></span></a>
+      </div>
+      <div class="grid-4" id="featured"></div>
+    </div>
+  </section>
+
+  <!-- HOW -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="section-head reveal">
+        <div><h2 data-i18n="home.howTitle"></h2><p data-i18n="home.howSub"></p></div>
+      </div>
+      <div class="grid-4 steps">
+        <div class="card step-card reveal"><h3 data-i18n="home.step1t"></h3><p data-i18n="home.step1d"></p></div>
+        <div class="card step-card reveal"><h3 data-i18n="home.step2t"></h3><p data-i18n="home.step2d"></p></div>
+        <div class="card step-card reveal"><h3 data-i18n="home.step3t"></h3><p data-i18n="home.step3d"></p></div>
+        <div class="card step-card reveal"><h3 data-i18n="home.step4t"></h3><p data-i18n="home.step4d"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS (animated banner) -->
+  <section class="section reviews-section" style="padding-top:0">
+    <div class="container">
+      <div class="section-head reveal">
+        <div><h2 data-i18n="home.reviewsTitle"></h2></div>
+        <div class="rating-summary" id="ratingSummary"></div>
+      </div>
+    </div>
+    <div class="marquee" id="reviews"></div>
+  </section>
+
+  <!-- MATERIALS -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="section-head reveal"><div><h2 data-i18n="home.materialsTitle"></h2></div></div>
+      <div class="materials-strip reveal" id="materials"></div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="container">
+    <div class="cta-band reveal">
+      <div><h2 data-i18n="home.ctaTitle"></h2><p data-i18n="home.ctaSub"></p></div>
+      <div class="actions">
+        <a href="devis.html" class="btn btn-primary" data-i18n="home.btnDevis"></a>
+        <a href="#" class="btn btn-wa" id="ctaWa"></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="site-footer"></footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/common.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+{
+  "name": "Laser ART Lixus",
+  "tagline": {
+    "fr": "Découpe laser, pliage et usinage CNC sur mesure",
+    "en": "Custom laser cutting, bending and CNC machining",
+    "ar": "قطع بالليزر، ثني وتشغيل CNC حسب الطلب"
+  },
+  "whatsapp": "212603515636",
+  "phone": "+212 603-515636",
+  "email": "plasmaartomar@gmail.com",
+  "address": {
+    "fr": "1699 Hay Al Ouafae, 92000 Larache, Maroc",
+    "en": "1699 Hay Al Ouafae, 92000 Larache, Morocco",
+    "ar": "1699 حي الوفاء، 92000 العرائش، المغرب"
+  },
+  "hours": {
+    "fr": "Lun – Sam : 8h30 – 18h30",
+    "en": "Mon – Sat: 8:30am – 6:30pm",
+    "ar": "الإثنين – السبت: 8:30 – 18:30"
+  },
+  "mapEmbed": "https://www.google.com/maps?q=Hay%20Al%20Ouafae%2C%2092000%20Larache%2C%20Maroc&output=embed",
+  "currency": { "fr": "DH", "en": "MAD", "ar": "درهم" },
+  "social": {
+    "facebook": "https://facebook.com/",
+    "instagram": "https://instagram.com/"
+  },
+  "stats": [
+    { "value": "12+", "label": { "fr": "ans d'expérience", "en": "years of experience", "ar": "سنة من الخبرة" } },
+    { "value": "4 500+", "label": { "fr": "commandes livrées", "en": "orders delivered", "ar": "طلبية مسلّمة" } },
+    { "value": "±0,1 mm", "label": { "fr": "précision de découpe", "en": "cutting precision", "ar": "دقة القطع" } },
+    { "value": "48h", "label": { "fr": "délai express", "en": "express lead time", "ar": "أجل سريع" } }
+  ],
+  "reviews": [
+    { "name": "Youssef B.", "city": "Casablanca", "rating": 5, "text": "Travail impeccable, découpe très propre sur de l'inox 3 mm. Devis reçu sur WhatsApp en moins d'une heure." },
+    { "name": "Sara El A.", "city": "Rabat", "rating": 5, "text": "خدمة ممتازة وسرعة في التنفيذ. اللوحة المعدنية ديال الدار جات زوينة بزاف." },
+    { "name": "Mehdi K.", "city": "Tanger", "rating": 5, "text": "Great quality brackets for our production line, delivered on time. Will order again." },
+    { "name": "Atelier Nour", "city": "Marrakech", "rating": 4, "text": "Panneaux claustra en acier corten parfaits pour notre riad. Très bon conseil sur le choix de l'épaisseur." },
+    { "name": "Hamza R.", "city": "Fès", "rating": 5, "text": "Pliage précis, trous taraudés nickel. Les prix sont clairs dès le configurateur." },
+    { "name": "Imane T.", "city": "Agadir", "rating": 5, "text": "طلبت الحروف المعدنية لواجهة المحل، النتيجة احترافية والثمن مناسب." },
+    { "name": "BTP Atlas", "city": "Kénitra", "rating": 5, "text": "Platines de fixation livrées en 48h pour un chantier urgent. Réactifs et sérieux." },
+    { "name": "Omar L.", "city": "Meknès", "rating": 4, "text": "Very responsive team, they checked my DXF file and suggested a cheaper material." }
+  ]
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Administration — Laser ART Lixus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="admin-body">
+  <header class="site-header admin-header">
+    <div class="nav-inner">
+      <a class="logo" href="index.html"><span class="logo-mark">◆</span>Laser ART Lixus <span class="admin-label">ADMIN</span></a>
+      <div class="nav-right"><button class="theme-toggle" id="adminTheme" type="button" aria-label="Changer de thème">◐</button><button class="btn btn-ghost btn-sm" id="logout" type="button" hidden>Déconnexion</button></div>
+    </div>
+  </header>
+  <main class="container admin-shell">
+    <section class="admin-login" id="loginPanel" hidden>
+      <span class="eyebrow">ESPACE ATELIER</span>
+      <h1>Administration</h1>
+      <p class="muted">Connectez-vous pour gérer les tarifs et les fichiers clients.</p>
+      <form id="loginForm" class="admin-login-form">
+        <label class="field"><span>Mot de passe administrateur</span><input id="adminPassword" type="password" autocomplete="current-password" required></label>
+        <button class="btn btn-primary" type="submit">Connexion</button>
+      </form>
+      <p class="admin-message" id="loginMessage" role="status"></p>
+    </section>
+
+    <section id="dashboard" hidden>
+      <div class="admin-title-row"><div><span class="eyebrow">LASER ART LIXUS / ATELIER</span><h1>Réglages & fichiers</h1><p class="muted">Les tarifs enregistrés sont immédiatement utilisés par le catalogue et les configurateurs.</p></div><span class="admin-status"><i></i> ESPACE PRIVÉ</span></div>
+      <div class="admin-tabs" role="tablist">
+        <button class="admin-tab active" type="button" data-tab="pricing">Tarifs & catalogue</button>
+        <button class="admin-tab" type="button" data-tab="uploads">Fichiers clients <span id="uploadCount">0</span></button>
+        <button class="admin-tab" type="button" data-tab="quotes">Devis & production <span id="quoteCount">0</span></button>
+      </div>
+      <section class="admin-view" id="pricingView">
+        <form id="pricingForm">
+          <div class="admin-section-head"><div><h2>Variables de calcul</h2><p class="muted">Montants exprimés dans la devise du site.</p></div><button class="btn btn-primary" type="submit">Enregistrer les tarifs</button></div>
+          <div class="admin-field-grid" id="globalPricing"></div>
+          <div class="admin-card"><h3>Tarifs de découpe par épaisseur</h3><div class="admin-rate-grid" id="cutRates"></div></div>
+          <div class="admin-card"><h3>Minimum d'achat matière</h3><p class="muted admin-hint">Quand une commande utilise moins de métal que ce que vous devez acheter, le client paie le minimum (une fois par commande, partagé entre les pièces). Minimum = le plus lourd entre le poids minimum et une tôle minimum, au prix/kg de la matière ; et jamais moins que le montant fixe de l'épaisseur (0 = calcul automatique seulement).</p><div class="admin-rate-grid" id="minPurchase"></div><h4 style="margin:16px 0 8px">Montant minimum fixe par épaisseur</h4><div class="admin-rate-grid" id="minByThickness"></div></div>
+          <div class="admin-card"><h3>Matières premières</h3><div class="admin-table-wrap"><table class="admin-table"><thead><tr><th>Matière</th><th>Prix / kg</th><th>Facteur découpe</th></tr></thead><tbody id="materialsRows"></tbody></table></div></div>
+          <div class="admin-card"><h3>Finitions</h3><div class="admin-table-wrap"><table class="admin-table"><thead><tr><th>Finition</th><th>Prix / dm²</th></tr></thead><tbody id="finishesRows"></tbody></table></div></div>
+          <div class="admin-card"><h3>Prix dégressif (remises quantité)</h3><p class="muted admin-hint">Chaque palier est un point de la courbe : 1 pièce = 0 %, puis la remise augmente progressivement pièce après pièce jusqu'au palier suivant (ex. 7 pièces entre 5 → 10 % et 10 → 15 % ≈ 12 %). La remise s'applique à la découpe et aux opérations, jamais à la matière ; la mise en route est comptée une seule fois par commande.</p><div class="admin-table-wrap"><table class="admin-table"><thead><tr><th>À partir de (pièces)</th><th>Remise (%)</th><th></th></tr></thead><tbody id="discountRows"></tbody></table></div><button type="button" class="btn btn-ghost btn-sm" id="addDiscount" style="margin-top:10px">+ Ajouter un palier</button></div>
+          <div class="admin-card"><h3>Prix catalogue par produit</h3><p class="muted admin-hint">Ajustement en pourcentage du prix calculé. 100 % = calcul normal, 115 % = +15 %. Le réglage s'applique aussi au configurateur du produit.</p><div class="admin-table-wrap"><table class="admin-table"><thead><tr><th>Produit</th><th>Ajustement</th></tr></thead><tbody id="productsRows"></tbody></table></div></div>
+          <div class="admin-form-bottom"><span class="admin-message" id="pricingMessage" role="status"></span><button class="btn btn-primary" type="submit">Enregistrer les tarifs</button></div>
+        </form>
+      </section>
+      <section class="admin-view" id="uploadsView" hidden>
+        <div class="admin-section-head"><div><h2>Plans reçus</h2><p class="muted">Suppression automatique 15 jours après réception. Vous pouvez aussi supprimer un fichier avant son échéance.</p></div><button class="btn btn-ghost" id="refreshUploads" type="button">Actualiser</button></div>
+        <div class="admin-card admin-table-wrap"><table class="admin-table"><thead><tr><th>Référence</th><th>Nom original</th><th>Taille</th><th>Reçu le</th><th>Expire le</th><th>Actions</th></tr></thead><tbody id="uploadsRows"></tbody></table><p class="admin-empty" id="uploadsEmpty" hidden>Aucun fichier conservé actuellement.</p></div>
+      </section>
+      <section class="admin-view" id="quotesView" hidden>
+        <div class="admin-section-head"><div><h2>Devis et suivi de fabrication</h2><p class="muted">Mettez à jour le statut après réception, étude, validation, production et contrôle.</p></div><button class="btn btn-ghost" id="refreshQuotes" type="button">Actualiser</button></div>
+        <div class="admin-card admin-table-wrap"><table class="admin-table"><thead><tr><th>Référence</th><th>Client</th><th>Pièces</th><th>Plans</th><th>Estimation</th><th>Reçu</th><th>Statut</th><th>Mis à jour</th></tr></thead><tbody id="quotesRows"></tbody></table><p class="admin-empty" id="quotesEmpty" hidden>Aucune demande enregistrée.</p></div>
+      </section>
+    </section>
+  </main>
+  <div class="admin-toast" id="adminToast" role="status" aria-live="polite"></div>
+  <script src="js/admin.js"></script>
+</body>
+</html>

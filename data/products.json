@@ -1,0 +1,4851 @@
+{
+  "pricing": {
+    "setupCost": 50.0,
+    "minPurchaseKg": 20.0,
+    "minSheet": {
+      "w": 500,
+      "h": 1000
+    },
+    "minMaterialByThickness": {
+      "4": 400.0
+    },
+    "cutRates": {
+      "1": 8.0,
+      "2": 12.0,
+      "3": 16.0,
+      "4": 22.0,
+      "5": 28.0,
+      "6": 35.0,
+      "8": 50.0,
+      "10": 65.0,
+      "12": 85.0,
+      "15": 110.0,
+      "20": 150.0,
+      "25": 190.0,
+      "0.5": 6.0,
+      "0.8": 7.0,
+      "1.5": 10.0
+    },
+    "holeFactor": 0.3,
+    "bendPrice": 15.0,
+    "threadPrice": 12.0,
+    "deburrPerMeter": 3.0,
+    "discounts": [
+      {
+        "min": 2,
+        "rate": 0.03
+      },
+      {
+        "min": 5,
+        "rate": 0.08
+      },
+      {
+        "min": 10,
+        "rate": 0.12
+      },
+      {
+        "min": 25,
+        "rate": 0.18
+      },
+      {
+        "min": 50,
+        "rate": 0.22
+      },
+      {
+        "min": 100,
+        "rate": 0.28
+      }
+    ]
+  },
+  "materials": [
+    {
+      "id": "acier",
+      "name": {
+        "fr": "Acier S235",
+        "en": "Steel S235",
+        "ar": "فولاذ S235"
+      },
+      "density": 7.85,
+      "priceKg": 14.0,
+      "cutFactor": 1.0,
+      "color": "#7b8594",
+      "thicknesses": [
+        1,
+        1.5,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10,
+        12,
+        15,
+        20
+      ]
+    },
+    {
+      "id": "galva",
+      "name": {
+        "fr": "Acier galvanisé",
+        "en": "Galvanized steel",
+        "ar": "فولاذ مجلفن"
+      },
+      "density": 7.85,
+      "priceKg": 18.0,
+      "cutFactor": 1.1,
+      "color": "#a3adb8",
+      "thicknesses": [
+        0.8,
+        1,
+        1.5,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "inox304",
+      "name": {
+        "fr": "Inox 304",
+        "en": "Stainless 304",
+        "ar": "إينوكس 304"
+      },
+      "density": 7.93,
+      "priceKg": 45.0,
+      "cutFactor": 1.4,
+      "color": "#c9d1da",
+      "thicknesses": [
+        0.8,
+        1,
+        1.5,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "inox316",
+      "name": {
+        "fr": "Inox 316",
+        "en": "Stainless 316",
+        "ar": "إينوكس 316"
+      },
+      "density": 8.0,
+      "priceKg": 60.0,
+      "cutFactor": 1.5,
+      "color": "#d5dbe2",
+      "thicknesses": [
+        1,
+        1.5,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "alu",
+      "name": {
+        "fr": "Aluminium 5754",
+        "en": "Aluminium 5754",
+        "ar": "ألومنيوم 5754"
+      },
+      "density": 2.7,
+      "priceKg": 40.0,
+      "cutFactor": 1.2,
+      "color": "#b8c4cc",
+      "thicknesses": [
+        1,
+        1.5,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "corten",
+      "name": {
+        "fr": "Acier Corten",
+        "en": "Corten steel",
+        "ar": "فولاذ كورتن"
+      },
+      "density": 7.85,
+      "priceKg": 25.0,
+      "cutFactor": 1.1,
+      "color": "#9a4b24",
+      "thicknesses": [
+        1.5,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "laiton",
+      "name": {
+        "fr": "Laiton",
+        "en": "Brass",
+        "ar": "نحاس أصفر"
+      },
+      "density": 8.5,
+      "priceKg": 85.0,
+      "cutFactor": 1.6,
+      "color": "#c9a24a",
+      "thicknesses": [
+        0.5,
+        0.8,
+        1,
+        1.5,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "cuivre",
+      "name": {
+        "fr": "Cuivre",
+        "en": "Copper",
+        "ar": "نحاس أحمر"
+      },
+      "density": 8.96,
+      "priceKg": 110.0,
+      "cutFactor": 1.8,
+      "color": "#b8693d",
+      "thicknesses": [
+        0.5,
+        0.8,
+        1,
+        1.5,
+        2,
+        3
+      ]
+    }
+  ],
+  "finishes": [
+    {
+      "id": "none",
+      "name": {
+        "fr": "Brut (sans finition)",
+        "en": "Raw (no finish)",
+        "ar": "خام (بدون تشطيب)"
+      },
+      "pricePerDm2": 0.0
+    },
+    {
+      "id": "powder",
+      "name": {
+        "fr": "Peinture poudre (époxy)",
+        "en": "Powder coating",
+        "ar": "طلاء بودرة (إيبوكسي)"
+      },
+      "pricePerDm2": 4.0,
+      "colors": true
+    },
+    {
+      "id": "galvanize",
+      "name": {
+        "fr": "Galvanisation à chaud",
+        "en": "Hot-dip galvanizing",
+        "ar": "جلفنة على الساخن"
+      },
+      "pricePerDm2": 5.0
+    },
+    {
+      "id": "brushed",
+      "name": {
+        "fr": "Brossage / satiné",
+        "en": "Brushed / satin",
+        "ar": "تلميع مصقول"
+      },
+      "pricePerDm2": 3.0
+    }
+  ],
+  "colors": [
+    {
+      "id": "RAL9005",
+      "name": {
+        "fr": "Noir mat",
+        "en": "Matte black",
+        "ar": "أسود مطفي"
+      },
+      "hex": "#0e0e10"
+    },
+    {
+      "id": "RAL9016",
+      "name": {
+        "fr": "Blanc",
+        "en": "White",
+        "ar": "أبيض"
+      },
+      "hex": "#f1f1ee"
+    },
+    {
+      "id": "RAL7016",
+      "name": {
+        "fr": "Gris anthracite",
+        "en": "Anthracite grey",
+        "ar": "رمادي أنثراسيت"
+      },
+      "hex": "#383e42"
+    },
+    {
+      "id": "RAL3020",
+      "name": {
+        "fr": "Rouge",
+        "en": "Red",
+        "ar": "أحمر"
+      },
+      "hex": "#c1121c"
+    },
+    {
+      "id": "RAL5010",
+      "name": {
+        "fr": "Bleu gentiane",
+        "en": "Gentian blue",
+        "ar": "أزرق"
+      },
+      "hex": "#0e4c92"
+    },
+    {
+      "id": "RAL1003",
+      "name": {
+        "fr": "Jaune",
+        "en": "Yellow",
+        "ar": "أصفر"
+      },
+      "hex": "#f5b800"
+    },
+    {
+      "id": "RAL6005",
+      "name": {
+        "fr": "Vert mousse",
+        "en": "Moss green",
+        "ar": "أخضر"
+      },
+      "hex": "#114232"
+    },
+    {
+      "id": "BRONZE",
+      "name": {
+        "fr": "Bronze",
+        "en": "Bronze",
+        "ar": "برونزي"
+      },
+      "hex": "#6f4e37"
+    }
+  ],
+  "categories": [
+    {
+      "id": "architecture",
+      "name": {
+        "fr": "Architecture & extérieur",
+        "en": "Architecture & outdoor",
+        "ar": "التجهيزات المعمارية والخارجية"
+      }
+    },
+    {
+      "id": "mobilier",
+      "name": {
+        "fr": "Mobilier",
+        "en": "Furniture",
+        "ar": "الأثاث"
+      }
+    },
+    {
+      "id": "deco",
+      "name": {
+        "fr": "Décoration & luminaires",
+        "en": "Decor & lighting",
+        "ar": "الديكور والإنارة"
+      }
+    },
+    {
+      "id": "rangement",
+      "name": {
+        "fr": "Atelier, bureau & commerce",
+        "en": "Workshop, office & retail",
+        "ar": "الورش والمكاتب والمحلات"
+      }
+    },
+    {
+      "id": "maison",
+      "name": {
+        "fr": "Auto, cuisine & maison",
+        "en": "Car, kitchen & home",
+        "ar": "السيارات والمطبخ والمنزل"
+      }
+    },
+    {
+      "id": "signaletique",
+      "name": {
+        "fr": "Signalétique",
+        "en": "Signage",
+        "ar": "اللافتات"
+      }
+    },
+    {
+      "id": "industrie",
+      "name": {
+        "fr": "Pièces industrielles & BTP",
+        "en": "Industrial & construction parts",
+        "ar": "قطع صناعية وبناء"
+      }
+    }
+  ],
+  "services": [
+    {
+      "id": "laser",
+      "icon": "laser",
+      "estimate": true,
+      "name": {
+        "fr": "Découpe laser",
+        "en": "Laser cutting",
+        "ar": "القطع بالليزر"
+      },
+      "desc": {
+        "fr": "Tôles de 0,5 à 25 mm, précision ±0,1 mm, acier, inox, alu, laiton.",
+        "en": "Sheets from 0.5 to 25 mm, ±0.1 mm precision, steel, stainless, aluminium, brass.",
+        "ar": "صفائح من 0.5 إلى 25 مم بدقة ±0.1 مم: فولاذ، إينوكس، ألومنيوم، نحاس."
+      }
+    },
+    {
+      "id": "plasma",
+      "icon": "plasma",
+      "estimate": true,
+      "name": {
+        "fr": "Découpe plasma",
+        "en": "Plasma cutting",
+        "ar": "القطع بالبلازما"
+      },
+      "desc": {
+        "fr": "Fortes épaisseurs jusqu'à 40 mm pour la charpente et la mécano-soudure.",
+        "en": "Thick plates up to 40 mm for structural and welded assemblies.",
+        "ar": "سماكات كبيرة حتى 40 مم للهياكل والتلحيم."
+      }
+    },
+    {
+      "id": "pliage",
+      "icon": "bend",
+      "estimate": true,
+      "name": {
+        "fr": "Pliage CNC",
+        "en": "CNC bending",
+        "ar": "الثني CNC"
+      },
+      "desc": {
+        "fr": "Presse plieuse 3 m / 135 t, angles précis et répétables.",
+        "en": "3 m / 135 t press brake, precise and repeatable angles.",
+        "ar": "مكبس ثني 3 م / 135 طن، زوايا دقيقة ومتكررة."
+      }
+    },
+    {
+      "id": "usinage",
+      "icon": "mill",
+      "estimate": false,
+      "name": {
+        "fr": "Usinage CNC",
+        "en": "CNC machining",
+        "ar": "التشغيل CNC"
+      },
+      "desc": {
+        "fr": "Fraisage et tournage de pièces mécaniques sur plan.",
+        "en": "Milling and turning of mechanical parts from drawings.",
+        "ar": "تفريز وخراطة القطع الميكانيكية حسب المخطط."
+      }
+    },
+    {
+      "id": "soudure",
+      "icon": "weld",
+      "estimate": false,
+      "name": {
+        "fr": "Soudure & assemblage",
+        "en": "Welding & assembly",
+        "ar": "اللحام والتجميع"
+      },
+      "desc": {
+        "fr": "Soudure TIG / MIG, assemblage de structures et mobilier.",
+        "en": "TIG / MIG welding, structure and furniture assembly.",
+        "ar": "لحام TIG / MIG، تجميع الهياكل والأثاث."
+      }
+    },
+    {
+      "id": "gravure",
+      "icon": "engrave",
+      "estimate": true,
+      "name": {
+        "fr": "Gravure & marquage",
+        "en": "Engraving & marking",
+        "ar": "النقش والوسم"
+      },
+      "desc": {
+        "fr": "Marquage laser de logos, numéros de série et textes.",
+        "en": "Laser marking of logos, serial numbers and text.",
+        "ar": "وسم بالليزر للشعارات والأرقام التسلسلية والنصوص."
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "panneau-claustra",
+      "category": "architecture",
+      "shape": "panel",
+      "featured": true,
+      "name": {
+        "fr": "Claustra, brise-vue & séparateur de pièce",
+        "en": "Privacy screen & room divider",
+        "ar": "سواتر وفواصل الحدائق والصالونات"
+      },
+      "short": {
+        "fr": "Panneau ajouré pour terrasse, jardin ou séparation de pièce.",
+        "en": "Patterned panel for terraces, gardens or dividing a room.",
+        "ar": "لوح مخرم للشرفة أو الحديقة أو لفصل الغرف."
+      },
+      "desc": {
+        "fr": "Panneau décoratif découpé au laser avec motif géométrique inspiré du moucharabieh. Idéal pour brise-vue, portail, garde-corps ou séparation intérieure. Motif sur mesure possible sur demande.",
+        "en": "Laser-cut decorative panel with a geometric mashrabiya-inspired pattern. Ideal for privacy screens, gates, railings or room dividers. Custom patterns available on request.",
+        "ar": "لوح زخرفي مقطوع بالليزر بنقش هندسي مستوحى من المشربية. مثالي للسواتر والأبواب والدرابزين والفواصل الداخلية. نقوش مخصصة عند الطلب."
+      },
+      "materials": [
+        "acier",
+        "corten",
+        "alu",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 3,
+        "w": 1000,
+        "h": 500
+      },
+      "dims": {
+        "editable": true,
+        "min": 200,
+        "max": 3000
+      },
+      "complexity": 12,
+      "holes": 6,
+      "bends": 0,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "5-7",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=laser+cut+privacy+screen+panels",
+        "https://www.pinterest.com/search/pins/?q=laser+cut+room+divider"
+      ]
+    },
+    {
+      "id": "cache-climatiseur",
+      "category": "architecture",
+      "shape": "grate",
+      "featured": true,
+      "name": {
+        "fr": "Cache-climatiseur & pompe à chaleur",
+        "en": "AC unit & heat-pump cover",
+        "ar": "أغطية المكيفات ومضخات الحرارة"
+      },
+      "short": {
+        "fr": "Habillage ajouré qui masque le groupe extérieur tout en laissant l’air circuler.",
+        "en": "Perforated enclosure that hides the outdoor unit while letting air flow.",
+        "ar": "غطاء مخرم يخفي الوحدة الخارجية مع الحفاظ على تدفق الهواء."
+      },
+      "desc": {
+        "fr": "Habillage ajouré qui masque le groupe extérieur tout en laissant l’air circuler. Découpé au laser, plié sur presse CNC puis protégé (galvanisation ou thermolaquage) pour durer en extérieur. Dimensions, motif, matière et couleur sur mesure.",
+        "en": "Perforated enclosure that hides the outdoor unit while letting air flow. Laser cut, bent on a CNC press brake, then protected (galvanising or powder coating) to last outdoors. Size, pattern, material and colour made to measure.",
+        "ar": "غطاء مخرم يخفي الوحدة الخارجية مع الحفاظ على تدفق الهواء. مقصوص بالليزر ومثني على مكبس CNC ثم محمي (جلفنة أو طلاء حراري) ليدوم في الخارج. المقاسات والنقش والمادة واللون حسب الطلب."
+      },
+      "materials": [
+        "galva",
+        "acier",
+        "corten",
+        "inox304",
+        "alu"
+      ],
+      "defaults": {
+        "material": "galva",
+        "thickness": 1.5,
+        "w": 900,
+        "h": 600
+      },
+      "dims": {
+        "editable": true,
+        "min": 150,
+        "max": 3000
+      },
+      "complexity": 6,
+      "holes": 0,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "5-7",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=laser+cut+air+conditioner+cover",
+        "https://www.pinterest.com/search/pins/?q=heat+pump+metal+cover"
+      ]
+    },
+    {
+      "id": "barbecue-brasero",
+      "category": "architecture",
+      "shape": "box",
+      "featured": false,
+      "name": {
+        "fr": "Barbecue, brasero & barbecue mural pliant",
+        "en": "BBQ, fire pit & folding wall grill",
+        "ar": "شواية وبراشيرو وشواية جدارية قابلة للطي"
+      },
+      "short": {
+        "fr": "Brasero en kit à emboîter ou barbecue mural rabattable, en acier épais.",
+        "en": "Slot-together fire pit kit or fold-down wall grill in thick steel.",
+        "ar": "براشيرو قابل للتركيب بالتعشيق أو شواية جدارية قابلة للطي من فولاذ سميك."
+      },
+      "desc": {
+        "fr": "Brasero en kit à emboîter ou barbecue mural rabattable, en acier épais. Découpé au laser, plié sur presse CNC puis protégé (galvanisation ou thermolaquage) pour durer en extérieur. Dimensions, motif, matière et couleur sur mesure.",
+        "en": "Slot-together fire pit kit or fold-down wall grill in thick steel. Laser cut, bent on a CNC press brake, then protected (galvanising or powder coating) to last outdoors. Size, pattern, material and colour made to measure.",
+        "ar": "براشيرو قابل للتركيب بالتعشيق أو شواية جدارية قابلة للطي من فولاذ سميك. مقصوص بالليزر ومثني على مكبس CNC ثم محمي (جلفنة أو طلاء حراري) ليدوم في الخارج. المقاسات والنقش والمادة واللون حسب الطلب."
+      },
+      "materials": [
+        "acier",
+        "corten",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 3,
+        "w": 800,
+        "h": 500
+      },
+      "dims": {
+        "editable": true,
+        "min": 125,
+        "max": 3000
+      },
+      "complexity": 3,
+      "holes": 6,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "5-7",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=flat+pack+laser+cut+fire+pit",
+        "https://www.pinterest.com/search/pins/?q=wall+mounted+foldable+bbq"
+      ]
+    },
+    {
+      "id": "jardiniere-modulaire",
+      "category": "architecture",
+      "shape": "box",
+      "featured": false,
+      "name": {
+        "fr": "Jardinière & bac à plantes modulaire",
+        "en": "Modular planter box",
+        "ar": "أصص وأحواض غرس معيارية"
+      },
+      "short": {
+        "fr": "Bacs pliés aux dimensions de votre terrasse, avec trous de drainage.",
+        "en": "Folded planters sized to your terrace, with drainage holes.",
+        "ar": "أحواض مثنية بمقاسات شرفتك مع ثقوب لتصريف الماء."
+      },
+      "desc": {
+        "fr": "Bacs pliés aux dimensions de votre terrasse, avec trous de drainage. Découpé au laser, plié sur presse CNC puis protégé (galvanisation ou thermolaquage) pour durer en extérieur. Dimensions, motif, matière et couleur sur mesure.",
+        "en": "Folded planters sized to your terrace, with drainage holes. Laser cut, bent on a CNC press brake, then protected (galvanising or powder coating) to last outdoors. Size, pattern, material and colour made to measure.",
+        "ar": "أحواض مثنية بمقاسات شرفتك مع ثقوب لتصريف الماء. مقصوص بالليزر ومثني على مكبس CNC ثم محمي (جلفنة أو طلاء حراري) ليدوم في الخارج. المقاسات والنقش والمادة واللون حسب الطلب."
+      },
+      "materials": [
+        "corten",
+        "galva",
+        "acier",
+        "alu"
+      ],
+      "defaults": {
+        "material": "corten",
+        "thickness": 2,
+        "w": 1000,
+        "h": 400
+      },
+      "dims": {
+        "editable": true,
+        "min": 100,
+        "max": 3000
+      },
+      "complexity": 1.5,
+      "holes": 4,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "4-6",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=metal+sheet+planter+boxes"
+      ]
+    },
+    {
+      "id": "boite-colis",
+      "category": "architecture",
+      "shape": "box",
+      "featured": false,
+      "name": {
+        "fr": "Boîte à colis & boîte aux lettres",
+        "en": "Parcel & letter box",
+        "ar": "صناديق الطرود والرسائل"
+      },
+      "short": {
+        "fr": "Boîte sécurisée pour recevoir colis et courrier, avec trappe et serrure.",
+        "en": "Secure box for parcels and mail, with flap and lock.",
+        "ar": "صندوق آمن لاستلام الطرود والبريد مع فتحة وقفل."
+      },
+      "desc": {
+        "fr": "Boîte sécurisée pour recevoir colis et courrier, avec trappe et serrure. Découpé au laser, plié sur presse CNC puis protégé (galvanisation ou thermolaquage) pour durer en extérieur. Dimensions, motif, matière et couleur sur mesure.",
+        "en": "Secure box for parcels and mail, with flap and lock. Laser cut, bent on a CNC press brake, then protected (galvanising or powder coating) to last outdoors. Size, pattern, material and colour made to measure.",
+        "ar": "صندوق آمن لاستلام الطرود والبريد مع فتحة وقفل. مقصوص بالليزر ومثني على مكبس CNC ثم محمي (جلفنة أو طلاء حراري) ليدوم في الخارج. المقاسات والنقش والمادة واللون حسب الطلب."
+      },
+      "materials": [
+        "galva",
+        "acier",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "galva",
+        "thickness": 1.5,
+        "w": 500,
+        "h": 400
+      },
+      "dims": {
+        "editable": true,
+        "min": 100,
+        "max": 3000
+      },
+      "complexity": 2.5,
+      "holes": 4,
+      "bends": 6,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "5-7",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=metal+parcel+delivery+box"
+      ]
+    },
+    {
+      "id": "portail-cloture",
+      "category": "architecture",
+      "shape": "panel",
+      "featured": true,
+      "name": {
+        "fr": "Portail & clôture découpés au laser",
+        "en": "Laser-cut gate & fence",
+        "ar": "بوابات وسياج مقصوصة بالليزر"
+      },
+      "short": {
+        "fr": "Panneaux de portail ajourés avec bords pliés pour la rigidité.",
+        "en": "Patterned gate panels with folded edges for stiffness.",
+        "ar": "ألواح بوابات مخرمة بحواف مثنية للتقوية."
+      },
+      "desc": {
+        "fr": "Panneaux de portail ajourés avec bords pliés pour la rigidité. Découpé au laser, plié sur presse CNC puis protégé (galvanisation ou thermolaquage) pour durer en extérieur. Dimensions, motif, matière et couleur sur mesure.",
+        "en": "Patterned gate panels with folded edges for stiffness. Laser cut, bent on a CNC press brake, then protected (galvanising or powder coating) to last outdoors. Size, pattern, material and colour made to measure.",
+        "ar": "ألواح بوابات مخرمة بحواف مثنية للتقوية. مقصوص بالليزر ومثني على مكبس CNC ثم محمي (جلفنة أو طلاء حراري) ليدوم في الخارج. المقاسات والنقش والمادة واللون حسب الطلب."
+      },
+      "materials": [
+        "acier",
+        "galva",
+        "corten"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 3,
+        "w": 1500,
+        "h": 1000
+      },
+      "dims": {
+        "editable": true,
+        "min": 250,
+        "max": 3000
+      },
+      "complexity": 8,
+      "holes": 8,
+      "bends": 2,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "7-10",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=laser+cut+gate+design"
+      ]
+    },
+    {
+      "id": "nichoir-mangeoire",
+      "category": "architecture",
+      "shape": "box",
+      "featured": false,
+      "name": {
+        "fr": "Nichoir & mangeoire à oiseaux",
+        "en": "Bird house & feeder",
+        "ar": "بيوت ومغذيات الطيور"
+      },
+      "short": {
+        "fr": "Petit abri décoratif pour oiseaux, motif découpé et toit plié.",
+        "en": "Small decorative bird shelter with a cut pattern and folded roof.",
+        "ar": "مأوى زخرفي صغير للطيور بنقوش مقصوصة وسقف مثني."
+      },
+      "desc": {
+        "fr": "Petit abri décoratif pour oiseaux, motif découpé et toit plié. Découpé au laser, plié sur presse CNC puis protégé (galvanisation ou thermolaquage) pour durer en extérieur. Dimensions, motif, matière et couleur sur mesure.",
+        "en": "Small decorative bird shelter with a cut pattern and folded roof. Laser cut, bent on a CNC press brake, then protected (galvanising or powder coating) to last outdoors. Size, pattern, material and colour made to measure.",
+        "ar": "مأوى زخرفي صغير للطيور بنقوش مقصوصة وسقف مثني. مقصوص بالليزر ومثني على مكبس CNC ثم محمي (جلفنة أو طلاء حراري) ليدوم في الخارج. المقاسات والنقش والمادة واللون حسب الطلب."
+      },
+      "materials": [
+        "corten",
+        "acier",
+        "galva"
+      ],
+      "defaults": {
+        "material": "corten",
+        "thickness": 1.5,
+        "w": 300,
+        "h": 250
+      },
+      "dims": {
+        "editable": true,
+        "min": 62,
+        "max": 3000
+      },
+      "complexity": 3,
+      "holes": 2,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "3-5",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=laser+cut+metal+bird+feeder"
+      ]
+    },
+    {
+      "id": "garde-corps",
+      "category": "architecture",
+      "shape": "panel",
+      "featured": false,
+      "name": {
+        "fr": "Garde-corps & rampe d’escalier",
+        "en": "Stair railing & balustrade panel",
+        "ar": "درابزين وحواجز الدرج"
+      },
+      "short": {
+        "fr": "Panneaux de garde-corps décoratifs pour escaliers, balcons et mezzanines.",
+        "en": "Decorative balustrade panels for stairs, balconies and mezzanines.",
+        "ar": "ألواح درابزين زخرفية للأدراج والشرفات والطوابق النصفية."
+      },
+      "desc": {
+        "fr": "Panneaux de garde-corps décoratifs pour escaliers, balcons et mezzanines. Découpé au laser, plié sur presse CNC puis protégé (galvanisation ou thermolaquage) pour durer en extérieur. Dimensions, motif, matière et couleur sur mesure.",
+        "en": "Decorative balustrade panels for stairs, balconies and mezzanines. Laser cut, bent on a CNC press brake, then protected (galvanising or powder coating) to last outdoors. Size, pattern, material and colour made to measure.",
+        "ar": "ألواح درابزين زخرفية للأدراج والشرفات والطوابق النصفية. مقصوص بالليزر ومثني على مكبس CNC ثم محمي (جلفنة أو طلاء حراري) ليدوم في الخارج. المقاسات والنقش والمادة واللون حسب الطلب."
+      },
+      "materials": [
+        "acier",
+        "inox304",
+        "corten"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 4,
+        "w": 1200,
+        "h": 900
+      },
+      "dims": {
+        "editable": true,
+        "min": 225,
+        "max": 3000
+      },
+      "complexity": 7,
+      "holes": 6,
+      "bends": 0,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "7-10",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=laser+cut+stair+railing"
+      ]
+    },
+    {
+      "id": "grille-ventilation",
+      "category": "architecture",
+      "shape": "grate",
+      "featured": false,
+      "name": {
+        "fr": "Grille de ventilation & panneau de façade",
+        "en": "Ventilation grille & façade panel",
+        "ar": "شبكات تهوية وواجهات معمارية"
+      },
+      "short": {
+        "fr": "Grilles d’aération et panneaux de façade perforés au motif de votre choix.",
+        "en": "Ventilation grilles and perforated façade panels in the pattern you choose.",
+        "ar": "شبكات تهوية وألواح واجهات مثقبة بالنقش الذي تختاره."
+      },
+      "desc": {
+        "fr": "Grilles d’aération et panneaux de façade perforés au motif de votre choix. Découpé au laser, plié sur presse CNC puis protégé (galvanisation ou thermolaquage) pour durer en extérieur. Dimensions, motif, matière et couleur sur mesure.",
+        "en": "Ventilation grilles and perforated façade panels in the pattern you choose. Laser cut, bent on a CNC press brake, then protected (galvanising or powder coating) to last outdoors. Size, pattern, material and colour made to measure.",
+        "ar": "شبكات تهوية وألواح واجهات مثقبة بالنقش الذي تختاره. مقصوص بالليزر ومثني على مكبس CNC ثم محمي (جلفنة أو طلاء حراري) ليدوم في الخارج. المقاسات والنقش والمادة واللون حسب الطلب."
+      },
+      "materials": [
+        "alu",
+        "galva",
+        "acier",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "alu",
+        "thickness": 2,
+        "w": 600,
+        "h": 400
+      },
+      "dims": {
+        "editable": true,
+        "min": 100,
+        "max": 3000
+      },
+      "complexity": 5,
+      "holes": 4,
+      "bends": 2,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "4-6",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=laser+cut+architectural+grille"
+      ]
+    },
+    {
+      "id": "range-buches",
+      "category": "architecture",
+      "shape": "rack",
+      "featured": false,
+      "name": {
+        "fr": "Range-bûches",
+        "en": "Firewood rack",
+        "ar": "حوامل حطب التدفئة"
+      },
+      "short": {
+        "fr": "Rangement pour bois de chauffage, à l’intérieur comme à l’extérieur.",
+        "en": "Firewood storage for indoors or outdoors.",
+        "ar": "حامل لتخزين حطب التدفئة داخل البيت أو خارجه."
+      },
+      "desc": {
+        "fr": "Rangement pour bois de chauffage, à l’intérieur comme à l’extérieur. Découpé au laser, plié sur presse CNC puis protégé (galvanisation ou thermolaquage) pour durer en extérieur. Dimensions, motif, matière et couleur sur mesure.",
+        "en": "Firewood storage for indoors or outdoors. Laser cut, bent on a CNC press brake, then protected (galvanising or powder coating) to last outdoors. Size, pattern, material and colour made to measure.",
+        "ar": "حامل لتخزين حطب التدفئة داخل البيت أو خارجه. مقصوص بالليزر ومثني على مكبس CNC ثم محمي (جلفنة أو طلاء حراري) ليدوم في الخارج. المقاسات والنقش والمادة واللون حسب الطلب."
+      },
+      "materials": [
+        "acier",
+        "corten"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 3,
+        "w": 800,
+        "h": 1000
+      },
+      "dims": {
+        "editable": true,
+        "min": 200,
+        "max": 3000
+      },
+      "complexity": 1.5,
+      "holes": 4,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "4-6",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=metal+firewood+rack"
+      ]
+    },
+    {
+      "id": "chaine-pluie",
+      "category": "architecture",
+      "shape": "frame",
+      "featured": false,
+      "name": {
+        "fr": "Chaîne de pluie & gouttière décorative",
+        "en": "Rain chain & decorative gutter",
+        "ar": "سلاسل المطر والمزاريب الزخرفية"
+      },
+      "short": {
+        "fr": "Maillons découpés et pliés qui guident l’eau de pluie avec élégance.",
+        "en": "Cut-and-folded links that guide rainwater in style.",
+        "ar": "حلقات مقصوصة ومثنية توجه مياه المطر بأناقة."
+      },
+      "desc": {
+        "fr": "Maillons découpés et pliés qui guident l’eau de pluie avec élégance. Découpé au laser, plié sur presse CNC puis protégé (galvanisation ou thermolaquage) pour durer en extérieur. Dimensions, motif, matière et couleur sur mesure.",
+        "en": "Cut-and-folded links that guide rainwater in style. Laser cut, bent on a CNC press brake, then protected (galvanising or powder coating) to last outdoors. Size, pattern, material and colour made to measure.",
+        "ar": "حلقات مقصوصة ومثنية توجه مياه المطر بأناقة. مقصوص بالليزر ومثني على مكبس CNC ثم محمي (جلفنة أو طلاء حراري) ليدوم في الخارج. المقاسات والنقش والمادة واللون حسب الطلب."
+      },
+      "materials": [
+        "cuivre",
+        "acier",
+        "corten"
+      ],
+      "defaults": {
+        "material": "cuivre",
+        "thickness": 1.5,
+        "w": 120,
+        "h": 120
+      },
+      "dims": {
+        "editable": true,
+        "min": 30,
+        "max": 3000
+      },
+      "complexity": 3,
+      "holes": 2,
+      "bends": 2,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "3-5",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=metal+rain+chain"
+      ]
+    },
+    {
+      "id": "auvent-marquise",
+      "category": "architecture",
+      "shape": "bracket",
+      "featured": false,
+      "name": {
+        "fr": "Auvent & marquise de porte",
+        "en": "Door canopy",
+        "ar": "مظلات معدنية للأبواب"
+      },
+      "short": {
+        "fr": "Auvent suspendu moderne pour entrée, plié et renforcé.",
+        "en": "Modern hanging canopy for entrances, folded and reinforced.",
+        "ar": "مظلة معلقة عصرية للمداخل، مثنية ومقواة."
+      },
+      "desc": {
+        "fr": "Auvent suspendu moderne pour entrée, plié et renforcé. Découpé au laser, plié sur presse CNC puis protégé (galvanisation ou thermolaquage) pour durer en extérieur. Dimensions, motif, matière et couleur sur mesure.",
+        "en": "Modern hanging canopy for entrances, folded and reinforced. Laser cut, bent on a CNC press brake, then protected (galvanising or powder coating) to last outdoors. Size, pattern, material and colour made to measure.",
+        "ar": "مظلة معلقة عصرية للمداخل، مثنية ومقواة. مقصوص بالليزر ومثني على مكبس CNC ثم محمي (جلفنة أو طلاء حراري) ليدوم في الخارج. المقاسات والنقش والمادة واللون حسب الطلب."
+      },
+      "materials": [
+        "acier",
+        "galva",
+        "alu"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 3,
+        "w": 1500,
+        "h": 1000
+      },
+      "dims": {
+        "editable": true,
+        "min": 250,
+        "max": 3000
+      },
+      "complexity": 2,
+      "holes": 6,
+      "bends": 2,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "7-10",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=modern+metal+door+canopy"
+      ]
+    },
+    {
+      "id": "coffret-compteur",
+      "category": "architecture",
+      "shape": "box",
+      "featured": false,
+      "name": {
+        "fr": "Coffret de protection pour compteur",
+        "en": "Meter box cover",
+        "ar": "صناديق حماية العدادات"
+      },
+      "short": {
+        "fr": "Coffret pour compteur d’eau ou d’électricité, avec porte et aérations.",
+        "en": "Enclosure for water or electricity meters, with door and vents.",
+        "ar": "صندوق لعدادات الماء أو الكهرباء مع باب وفتحات تهوية."
+      },
+      "desc": {
+        "fr": "Coffret pour compteur d’eau ou d’électricité, avec porte et aérations. Découpé au laser, plié sur presse CNC puis protégé (galvanisation ou thermolaquage) pour durer en extérieur. Dimensions, motif, matière et couleur sur mesure.",
+        "en": "Enclosure for water or electricity meters, with door and vents. Laser cut, bent on a CNC press brake, then protected (galvanising or powder coating) to last outdoors. Size, pattern, material and colour made to measure.",
+        "ar": "صندوق لعدادات الماء أو الكهرباء مع باب وفتحات تهوية. مقصوص بالليزر ومثني على مكبس CNC ثم محمي (جلفنة أو طلاء حراري) ليدوم في الخارج. المقاسات والنقش والمادة واللون حسب الطلب."
+      },
+      "materials": [
+        "galva",
+        "acier",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "galva",
+        "thickness": 1.5,
+        "w": 500,
+        "h": 600
+      },
+      "dims": {
+        "editable": true,
+        "min": 125,
+        "max": 3000
+      },
+      "complexity": 1.5,
+      "holes": 4,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "5-7",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=metal+meter+box+cover"
+      ]
+    },
+    {
+      "id": "cache-poubelles",
+      "category": "architecture",
+      "shape": "panel",
+      "featured": false,
+      "name": {
+        "fr": "Cache-poubelles décoratif",
+        "en": "Bin enclosure",
+        "ar": "سواتر حاويات القمامة"
+      },
+      "short": {
+        "fr": "Abri ajouré qui cache les conteneurs à déchets du jardin ou de la résidence.",
+        "en": "Patterned shelter that hides garden or building waste bins.",
+        "ar": "ساتر مخرم يخفي حاويات القمامة في الحديقة أو الإقامة."
+      },
+      "desc": {
+        "fr": "Abri ajouré qui cache les conteneurs à déchets du jardin ou de la résidence. Découpé au laser, plié sur presse CNC puis protégé (galvanisation ou thermolaquage) pour durer en extérieur. Dimensions, motif, matière et couleur sur mesure.",
+        "en": "Patterned shelter that hides garden or building waste bins. Laser cut, bent on a CNC press brake, then protected (galvanising or powder coating) to last outdoors. Size, pattern, material and colour made to measure.",
+        "ar": "ساتر مخرم يخفي حاويات القمامة في الحديقة أو الإقامة. مقصوص بالليزر ومثني على مكبس CNC ثم محمي (جلفنة أو طلاء حراري) ليدوم في الخارج. المقاسات والنقش والمادة واللون حسب الطلب."
+      },
+      "materials": [
+        "galva",
+        "corten",
+        "acier"
+      ],
+      "defaults": {
+        "material": "galva",
+        "thickness": 2,
+        "w": 1400,
+        "h": 1200
+      },
+      "dims": {
+        "editable": true,
+        "min": 300,
+        "max": 3000
+      },
+      "complexity": 5,
+      "holes": 8,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "7-10",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=metal+trash+can+enclosure"
+      ]
+    },
+    {
+      "id": "grille-sol",
+      "category": "architecture",
+      "shape": "grate",
+      "featured": false,
+      "name": {
+        "fr": "Grille d’arbre & grille de caniveau",
+        "en": "Tree grate & drain grate",
+        "ar": "شبكات الأشجار وأغطية المصارف"
+      },
+      "short": {
+        "fr": "Grilles de sol épaisses pour pieds d’arbres, caniveaux et regards.",
+        "en": "Thick floor grates for tree pits, drains and channels.",
+        "ar": "شبكات أرضية سميكة لجذوع الأشجار والمصارف والقنوات."
+      },
+      "desc": {
+        "fr": "Grilles de sol épaisses pour pieds d’arbres, caniveaux et regards. Découpé au laser, plié sur presse CNC puis protégé (galvanisation ou thermolaquage) pour durer en extérieur. Dimensions, motif, matière et couleur sur mesure.",
+        "en": "Thick floor grates for tree pits, drains and channels. Laser cut, bent on a CNC press brake, then protected (galvanising or powder coating) to last outdoors. Size, pattern, material and colour made to measure.",
+        "ar": "شبكات أرضية سميكة لجذوع الأشجار والمصارف والقنوات. مقصوص بالليزر ومثني على مكبس CNC ثم محمي (جلفنة أو طلاء حراري) ليدوم في الخارج. المقاسات والنقش والمادة واللون حسب الطلب."
+      },
+      "materials": [
+        "acier",
+        "galva",
+        "corten",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 6,
+        "w": 1000,
+        "h": 1000
+      },
+      "dims": {
+        "editable": true,
+        "min": 250,
+        "max": 3000
+      },
+      "complexity": 6,
+      "holes": 0,
+      "bends": 0,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "5-7",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=laser+cut+tree+grate",
+        "https://www.pinterest.com/search/pins/?q=laser+cut+drain+grate"
+      ]
+    },
+    {
+      "id": "treillage-arche",
+      "category": "architecture",
+      "shape": "panel",
+      "featured": false,
+      "name": {
+        "fr": "Treillage & arche pour plantes grimpantes",
+        "en": "Garden trellis & arch",
+        "ar": "دعامات وأقواس للنباتات المتسلقة"
+      },
+      "short": {
+        "fr": "Panneaux ajourés pour faire grimper les plantes sur un mur ou une arche.",
+        "en": "Open panels for climbing plants on a wall or arch.",
+        "ar": "ألواح مخرمة لتسلق النباتات على جدار أو قوس."
+      },
+      "desc": {
+        "fr": "Panneaux ajourés pour faire grimper les plantes sur un mur ou une arche. Découpé au laser, plié sur presse CNC puis protégé (galvanisation ou thermolaquage) pour durer en extérieur. Dimensions, motif, matière et couleur sur mesure.",
+        "en": "Open panels for climbing plants on a wall or arch. Laser cut, bent on a CNC press brake, then protected (galvanising or powder coating) to last outdoors. Size, pattern, material and colour made to measure.",
+        "ar": "ألواح مخرمة لتسلق النباتات على جدار أو قوس. مقصوص بالليزر ومثني على مكبس CNC ثم محمي (جلفنة أو طلاء حراري) ليدوم في الخارج. المقاسات والنقش والمادة واللون حسب الطلب."
+      },
+      "materials": [
+        "acier",
+        "corten",
+        "galva"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 3,
+        "w": 1000,
+        "h": 1800
+      },
+      "dims": {
+        "editable": true,
+        "min": 250,
+        "max": 3000
+      },
+      "complexity": 6,
+      "holes": 4,
+      "bends": 0,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "5-7",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=metal+garden+trellis+laser+cut"
+      ]
+    },
+    {
+      "id": "borne-lumineuse",
+      "category": "architecture",
+      "shape": "lamp",
+      "featured": false,
+      "name": {
+        "fr": "Borne lumineuse de jardin",
+        "en": "Garden bollard light",
+        "ar": "أعمدة إنارة للحدائق"
+      },
+      "short": {
+        "fr": "Colonne ajourée qui projette des motifs de lumière sur les allées.",
+        "en": "Patterned column that casts light patterns on paths.",
+        "ar": "عمود مخرم يعكس نقوش الضوء على الممرات."
+      },
+      "desc": {
+        "fr": "Colonne ajourée qui projette des motifs de lumière sur les allées. Découpé au laser, plié sur presse CNC puis protégé (galvanisation ou thermolaquage) pour durer en extérieur. Dimensions, motif, matière et couleur sur mesure.",
+        "en": "Patterned column that casts light patterns on paths. Laser cut, bent on a CNC press brake, then protected (galvanising or powder coating) to last outdoors. Size, pattern, material and colour made to measure.",
+        "ar": "عمود مخرم يعكس نقوش الضوء على الممرات. مقصوص بالليزر ومثني على مكبس CNC ثم محمي (جلفنة أو طلاء حراري) ليدوم في الخارج. المقاسات والنقش والمادة واللون حسب الطلب."
+      },
+      "materials": [
+        "corten",
+        "acier",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "corten",
+        "thickness": 2,
+        "w": 600,
+        "h": 300
+      },
+      "dims": {
+        "editable": true,
+        "min": 75,
+        "max": 3000
+      },
+      "complexity": 5,
+      "holes": 2,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "5-7",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=laser+cut+bollard+light"
+      ]
+    },
+    {
+      "id": "support-velos",
+      "category": "architecture",
+      "shape": "rack",
+      "featured": false,
+      "name": {
+        "fr": "Range-vélos mural & au sol",
+        "en": "Wall & floor bike rack",
+        "ar": "حوامل الدراجات الجدارية والأرضية"
+      },
+      "short": {
+        "fr": "Supports pour garer et ranger les vélos au garage ou dans une résidence.",
+        "en": "Racks to park and store bikes in a garage or building.",
+        "ar": "حوامل لركن الدراجات وتخزينها في المرآب أو الإقامة."
+      },
+      "desc": {
+        "fr": "Supports pour garer et ranger les vélos au garage ou dans une résidence. Découpé au laser, plié sur presse CNC puis protégé (galvanisation ou thermolaquage) pour durer en extérieur. Dimensions, motif, matière et couleur sur mesure.",
+        "en": "Racks to park and store bikes in a garage or building. Laser cut, bent on a CNC press brake, then protected (galvanising or powder coating) to last outdoors. Size, pattern, material and colour made to measure.",
+        "ar": "حوامل لركن الدراجات وتخزينها في المرآب أو الإقامة. مقصوص بالليزر ومثني على مكبس CNC ثم محمي (جلفنة أو طلاء حراري) ليدوم في الخارج. المقاسات والنقش والمادة واللون حسب الطلب."
+      },
+      "materials": [
+        "galva",
+        "acier",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "galva",
+        "thickness": 3,
+        "w": 800,
+        "h": 400
+      },
+      "dims": {
+        "editable": true,
+        "min": 100,
+        "max": 3000
+      },
+      "complexity": 2,
+      "holes": 4,
+      "bends": 2,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "4-6",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=sheet+metal+bike+rack"
+      ]
+    },
+    {
+      "id": "support-etagere",
+      "category": "mobilier",
+      "shape": "shelf",
+      "featured": false,
+      "name": {
+        "fr": "Étagère murale & supports",
+        "en": "Wall shelf & brackets",
+        "ar": "رفوف جدارية ومساند"
+      },
+      "short": {
+        "fr": "Étagères murales géométriques ou supports en L pour plateaux bois.",
+        "en": "Geometric wall shelves or L-brackets for wooden boards.",
+        "ar": "رفوف جدارية هندسية أو مساند على شكل L للألواح الخشبية."
+      },
+      "desc": {
+        "fr": "Support d'étagère plié en L, design épuré. Vendu à l'unité, idéal en acier 4 mm noir mat pour étagères bois.",
+        "en": "L-bent shelf bracket with a clean design. Sold individually, ideal in 4 mm matte black steel for wooden shelves.",
+        "ar": "حامل رف مثني على شكل L بتصميم أنيق. يباع بالوحدة، مثالي بفولاذ 4 مم أسود مطفي للرفوف الخشبية."
+      },
+      "materials": [
+        "acier",
+        "inox304",
+        "alu"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 4,
+        "w": 200,
+        "h": 40,
+        "finish": "powder",
+        "color": "RAL9005"
+      },
+      "dims": {
+        "editable": true,
+        "min": 80,
+        "max": 600
+      },
+      "complexity": 1.2,
+      "holes": 3,
+      "bends": 1,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "4-6",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=metal+wall+shelf+laser+cut"
+      ]
+    },
+    {
+      "id": "table-basse",
+      "category": "mobilier",
+      "shape": "table",
+      "featured": true,
+      "name": {
+        "fr": "Table basse en tôle pliée",
+        "en": "Folded sheet-metal coffee table",
+        "ar": "طاولات قهوة معدنية مثنية"
+      },
+      "short": {
+        "fr": "Table basse monobloc pliée, plateau plein ou ajouré.",
+        "en": "One-piece folded coffee table with a solid or patterned top.",
+        "ar": "طاولة قهوة من قطعة واحدة مثنية بسطح مصمت أو مخرم."
+      },
+      "desc": {
+        "fr": "Table basse monobloc pliée, plateau plein ou ajouré. Fabriqué en tôle découpée au laser et pliée, assemblé par pliage, rivetage ou soudure selon le modèle. Finition thermolaquée au choix, dimensions sur mesure.",
+        "en": "One-piece folded coffee table with a solid or patterned top. Made from laser-cut, folded sheet metal, assembled by folding, riveting or welding depending on the model. Powder-coat colour of your choice, made to measure.",
+        "ar": "طاولة قهوة من قطعة واحدة مثنية بسطح مصمت أو مخرم. مصنوع من صفيح مقصوص بالليزر ومثني، ويُجمّع بالثني أو البرشمة أو اللحام حسب النموذج. طلاء حراري باللون الذي تختاره ومقاسات حسب الطلب."
+      },
+      "materials": [
+        "acier",
+        "alu",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 3,
+        "w": 1000,
+        "h": 600
+      },
+      "dims": {
+        "editable": true,
+        "min": 150,
+        "max": 3000
+      },
+      "complexity": 2,
+      "holes": 4,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "7-10",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=sheet+metal+coffee+table"
+      ]
+    },
+    {
+      "id": "bureau-gestion-cables",
+      "category": "mobilier",
+      "shape": "table",
+      "featured": false,
+      "name": {
+        "fr": "Bureau avec goulotte à câbles intégrée",
+        "en": "Desk with built-in cable management",
+        "ar": "مكاتب مع تنظيم الكابلات"
+      },
+      "short": {
+        "fr": "Bureau en tôle pliée avec passe-câbles et goulotte intégrés.",
+        "en": "Folded steel desk with built-in grommets and cable tray.",
+        "ar": "مكتب من الصفيح المثني بفتحات ومجرى مدمج للكابلات."
+      },
+      "desc": {
+        "fr": "Bureau en tôle pliée avec passe-câbles et goulotte intégrés. Fabriqué en tôle découpée au laser et pliée, assemblé par pliage, rivetage ou soudure selon le modèle. Finition thermolaquée au choix, dimensions sur mesure.",
+        "en": "Folded steel desk with built-in grommets and cable tray. Made from laser-cut, folded sheet metal, assembled by folding, riveting or welding depending on the model. Powder-coat colour of your choice, made to measure.",
+        "ar": "مكتب من الصفيح المثني بفتحات ومجرى مدمج للكابلات. مصنوع من صفيح مقصوص بالليزر ومثني، ويُجمّع بالثني أو البرشمة أو اللحام حسب النموذج. طلاء حراري باللون الذي تختاره ومقاسات حسب الطلب."
+      },
+      "materials": [
+        "acier",
+        "alu",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 2,
+        "w": 1400,
+        "h": 700
+      },
+      "dims": {
+        "editable": true,
+        "min": 175,
+        "max": 3000
+      },
+      "complexity": 2.5,
+      "holes": 8,
+      "bends": 6,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "7-10",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=modern+sheet+metal+desk"
+      ]
+    },
+    {
+      "id": "chevet-tables-gigognes",
+      "category": "mobilier",
+      "shape": "table",
+      "featured": false,
+      "name": {
+        "fr": "Table de chevet & tables gigognes",
+        "en": "Nightstand & nesting tables",
+        "ar": "طاولات جانبية ومتداخلة"
+      },
+      "short": {
+        "fr": "Petites tables pliées, seules ou en série qui s’emboîtent.",
+        "en": "Small folded tables, on their own or as a nesting set.",
+        "ar": "طاولات صغيرة مثنية، مفردة أو مجموعة متداخلة."
+      },
+      "desc": {
+        "fr": "Petites tables pliées, seules ou en série qui s’emboîtent. Fabriqué en tôle découpée au laser et pliée, assemblé par pliage, rivetage ou soudure selon le modèle. Finition thermolaquée au choix, dimensions sur mesure.",
+        "en": "Small folded tables, on their own or as a nesting set. Made from laser-cut, folded sheet metal, assembled by folding, riveting or welding depending on the model. Powder-coat colour of your choice, made to measure.",
+        "ar": "طاولات صغيرة مثنية، مفردة أو مجموعة متداخلة. مصنوع من صفيح مقصوص بالليزر ومثني، ويُجمّع بالثني أو البرشمة أو اللحام حسب النموذج. طلاء حراري باللون الذي تختاره ومقاسات حسب الطلب."
+      },
+      "materials": [
+        "acier",
+        "alu",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 2,
+        "w": 450,
+        "h": 450
+      },
+      "dims": {
+        "editable": true,
+        "min": 112,
+        "max": 3000
+      },
+      "complexity": 2,
+      "holes": 2,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "5-7",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=folded+metal+nightstand",
+        "https://www.pinterest.com/search/pins/?q=nesting+metal+side+tables"
+      ]
+    },
+    {
+      "id": "chaise-tabouret",
+      "category": "mobilier",
+      "shape": "stand",
+      "featured": false,
+      "name": {
+        "fr": "Chaise & tabouret en tôle pliée",
+        "en": "Folded sheet-metal chair & stool",
+        "ar": "كراسي ومقاعد من الصفيح المثني"
+      },
+      "short": {
+        "fr": "Assises pliées sans soudure visible, pour l’intérieur ou la terrasse.",
+        "en": "Folded seats with no visible welds, for indoors or the terrace.",
+        "ar": "مقاعد مثنية بدون لحام ظاهر للداخل أو الشرفة."
+      },
+      "desc": {
+        "fr": "Assises pliées sans soudure visible, pour l’intérieur ou la terrasse. Fabriqué en tôle découpée au laser et pliée, assemblé par pliage, rivetage ou soudure selon le modèle. Finition thermolaquée au choix, dimensions sur mesure.",
+        "en": "Folded seats with no visible welds, for indoors or the terrace. Made from laser-cut, folded sheet metal, assembled by folding, riveting or welding depending on the model. Powder-coat colour of your choice, made to measure.",
+        "ar": "مقاعد مثنية بدون لحام ظاهر للداخل أو الشرفة. مصنوع من صفيح مقصوص بالليزر ومثني، ويُجمّع بالثني أو البرشمة أو اللحام حسب النموذج. طلاء حراري باللون الذي تختاره ومقاسات حسب الطلب."
+      },
+      "materials": [
+        "acier",
+        "alu",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 3,
+        "w": 500,
+        "h": 900
+      },
+      "dims": {
+        "editable": true,
+        "min": 125,
+        "max": 3000
+      },
+      "complexity": 3,
+      "holes": 4,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "7-10",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=sheet+metal+chair+design",
+        "https://www.pinterest.com/search/pins/?q=folded+metal+stool"
+      ]
+    },
+    {
+      "id": "buffet-perfore",
+      "category": "mobilier",
+      "shape": "box",
+      "featured": false,
+      "name": {
+        "fr": "Buffet & armoire à portes perforées",
+        "en": "Sideboard with perforated doors",
+        "ar": "خزائن بأبواب مخرمة"
+      },
+      "short": {
+        "fr": "Meuble de rangement à compartiments avec portes au motif perforé.",
+        "en": "Compartment storage unit with perforated pattern doors.",
+        "ar": "خزانة مقسمة بأبواب ذات نقوش مثقبة."
+      },
+      "desc": {
+        "fr": "Meuble de rangement à compartiments avec portes au motif perforé. Fabriqué en tôle découpée au laser et pliée, assemblé par pliage, rivetage ou soudure selon le modèle. Finition thermolaquée au choix, dimensions sur mesure.",
+        "en": "Compartment storage unit with perforated pattern doors. Made from laser-cut, folded sheet metal, assembled by folding, riveting or welding depending on the model. Powder-coat colour of your choice, made to measure.",
+        "ar": "خزانة مقسمة بأبواب ذات نقوش مثقبة. مصنوع من صفيح مقصوص بالليزر ومثني، ويُجمّع بالثني أو البرشمة أو اللحام حسب النموذج. طلاء حراري باللون الذي تختاره ومقاسات حسب الطلب."
+      },
+      "materials": [
+        "acier",
+        "alu",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 1.5,
+        "w": 1600,
+        "h": 800
+      },
+      "dims": {
+        "editable": true,
+        "min": 200,
+        "max": 3000
+      },
+      "complexity": 5,
+      "holes": 8,
+      "bends": 8,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "10-15",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=perforated+metal+sideboard"
+      ]
+    },
+    {
+      "id": "range-chaussures",
+      "category": "mobilier",
+      "shape": "rack",
+      "featured": false,
+      "name": {
+        "fr": "Meuble à chaussures",
+        "en": "Shoe storage unit",
+        "ar": "وحدات تخزين الأحذية"
+      },
+      "short": {
+        "fr": "Rangement à chaussures mural ou sur pieds, étagères pliées.",
+        "en": "Wall-mounted or free-standing shoe storage with folded shelves.",
+        "ar": "وحدة أحذية جدارية أو أرضية برفوف مثنية."
+      },
+      "desc": {
+        "fr": "Rangement à chaussures mural ou sur pieds, étagères pliées. Fabriqué en tôle découpée au laser et pliée, assemblé par pliage, rivetage ou soudure selon le modèle. Finition thermolaquée au choix, dimensions sur mesure.",
+        "en": "Wall-mounted or free-standing shoe storage with folded shelves. Made from laser-cut, folded sheet metal, assembled by folding, riveting or welding depending on the model. Powder-coat colour of your choice, made to measure.",
+        "ar": "وحدة أحذية جدارية أو أرضية برفوف مثنية. مصنوع من صفيح مقصوص بالليزر ومثني، ويُجمّع بالثني أو البرشمة أو اللحام حسب النموذج. طلاء حراري باللون الذي تختاره ومقاسات حسب الطلب."
+      },
+      "materials": [
+        "acier",
+        "alu",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 1.5,
+        "w": 900,
+        "h": 1000
+      },
+      "dims": {
+        "editable": true,
+        "min": 225,
+        "max": 3000
+      },
+      "complexity": 2,
+      "holes": 6,
+      "bends": 6,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "5-7",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=metal+shoe+storage+rack"
+      ]
+    },
+    {
+      "id": "meuble-tv",
+      "category": "mobilier",
+      "shape": "table",
+      "featured": false,
+      "name": {
+        "fr": "Meuble TV géométrique",
+        "en": "Geometric TV unit",
+        "ar": "حوامل تلفزيون هندسية"
+      },
+      "short": {
+        "fr": "Meuble TV bas aux lignes pliées, avec passage de câbles.",
+        "en": "Low TV unit with folded lines and a cable pass-through.",
+        "ar": "حامل تلفزيون منخفض بخطوط مثنية وممر للكابلات."
+      },
+      "desc": {
+        "fr": "Meuble TV bas aux lignes pliées, avec passage de câbles. Fabriqué en tôle découpée au laser et pliée, assemblé par pliage, rivetage ou soudure selon le modèle. Finition thermolaquée au choix, dimensions sur mesure.",
+        "en": "Low TV unit with folded lines and a cable pass-through. Made from laser-cut, folded sheet metal, assembled by folding, riveting or welding depending on the model. Powder-coat colour of your choice, made to measure.",
+        "ar": "حامل تلفزيون منخفض بخطوط مثنية وممر للكابلات. مصنوع من صفيح مقصوص بالليزر ومثني، ويُجمّع بالثني أو البرشمة أو اللحام حسب النموذج. طلاء حراري باللون الذي تختاره ومقاسات حسب الطلب."
+      },
+      "materials": [
+        "acier",
+        "alu",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 2,
+        "w": 1600,
+        "h": 450
+      },
+      "dims": {
+        "editable": true,
+        "min": 112,
+        "max": 3000
+      },
+      "complexity": 2.5,
+      "holes": 6,
+      "bends": 6,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "7-10",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=sheet+metal+tv+unit"
+      ]
+    },
+    {
+      "id": "desserte-bar",
+      "category": "mobilier",
+      "shape": "rack",
+      "featured": false,
+      "name": {
+        "fr": "Desserte & chariot de service",
+        "en": "Serving & bar cart",
+        "ar": "عربات تقديم الضيافة"
+      },
+      "short": {
+        "fr": "Chariot à roulettes avec plateaux pliés pour servir boissons et collations.",
+        "en": "Rolling cart with folded trays for serving drinks and snacks.",
+        "ar": "عربة بعجلات وصوانٍ مثنية لتقديم المشروبات والضيافة."
+      },
+      "desc": {
+        "fr": "Chariot à roulettes avec plateaux pliés pour servir boissons et collations. Fabriqué en tôle découpée au laser et pliée, assemblé par pliage, rivetage ou soudure selon le modèle. Finition thermolaquée au choix, dimensions sur mesure.",
+        "en": "Rolling cart with folded trays for serving drinks and snacks. Made from laser-cut, folded sheet metal, assembled by folding, riveting or welding depending on the model. Powder-coat colour of your choice, made to measure.",
+        "ar": "عربة بعجلات وصوانٍ مثنية لتقديم المشروبات والضيافة. مصنوع من صفيح مقصوص بالليزر ومثني، ويُجمّع بالثني أو البرشمة أو اللحام حسب النموذج. طلاء حراري باللون الذي تختاره ومقاسات حسب الطلب."
+      },
+      "materials": [
+        "acier",
+        "alu",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 1.5,
+        "w": 800,
+        "h": 900
+      },
+      "dims": {
+        "editable": true,
+        "min": 200,
+        "max": 3000
+      },
+      "complexity": 2.5,
+      "holes": 6,
+      "bends": 6,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "7-10",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=metal+bar+cart+modern"
+      ]
+    },
+    {
+      "id": "table-terrasse",
+      "category": "mobilier",
+      "shape": "table",
+      "featured": false,
+      "name": {
+        "fr": "Table de jardin, de café & de balcon",
+        "en": "Garden, café & balcony table",
+        "ar": "طاولات الحدائق والمقاهي والشرفات"
+      },
+      "short": {
+        "fr": "Tables thermolaquées pour l’extérieur, dont des modèles à suspendre au balcon.",
+        "en": "Powder-coated outdoor tables, including balcony-hung models.",
+        "ar": "طاولات خارجية مطلية، منها نماذج تعلق على الشرفة."
+      },
+      "desc": {
+        "fr": "Tables thermolaquées pour l’extérieur, dont des modèles à suspendre au balcon. Fabriqué en tôle découpée au laser et pliée, assemblé par pliage, rivetage ou soudure selon le modèle. Finition thermolaquée au choix, dimensions sur mesure.",
+        "en": "Powder-coated outdoor tables, including balcony-hung models. Made from laser-cut, folded sheet metal, assembled by folding, riveting or welding depending on the model. Powder-coat colour of your choice, made to measure.",
+        "ar": "طاولات خارجية مطلية، منها نماذج تعلق على الشرفة. مصنوع من صفيح مقصوص بالليزر ومثني، ويُجمّع بالثني أو البرشمة أو اللحام حسب النموذج. طلاء حراري باللون الذي تختاره ومقاسات حسب الطلب."
+      },
+      "materials": [
+        "alu",
+        "acier",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "alu",
+        "thickness": 3,
+        "w": 1200,
+        "h": 800
+      },
+      "dims": {
+        "editable": true,
+        "min": 200,
+        "max": 3000
+      },
+      "complexity": 2,
+      "holes": 4,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "7-10",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=powder+coated+outdoor+table",
+        "https://www.pinterest.com/search/pins/?q=metal+balcony+hanging+table"
+      ]
+    },
+    {
+      "id": "support-ecran",
+      "category": "mobilier",
+      "shape": "stand",
+      "featured": false,
+      "name": {
+        "fr": "Rehausseur & support multi-écrans",
+        "en": "Monitor riser & multi-screen mount",
+        "ar": "حوامل الشاشات المفردة والمتعددة"
+      },
+      "short": {
+        "fr": "Rehausseur pour un écran ou support sur mesure pour plusieurs écrans.",
+        "en": "Riser for one screen or a custom mount for several screens.",
+        "ar": "حامل لرفع شاشة واحدة أو حامل مخصص لعدة شاشات."
+      },
+      "desc": {
+        "fr": "Rehausseur pour un écran ou support sur mesure pour plusieurs écrans. Fabriqué en tôle découpée au laser et pliée, assemblé par pliage, rivetage ou soudure selon le modèle. Finition thermolaquée au choix, dimensions sur mesure.",
+        "en": "Riser for one screen or a custom mount for several screens. Made from laser-cut, folded sheet metal, assembled by folding, riveting or welding depending on the model. Powder-coat colour of your choice, made to measure.",
+        "ar": "حامل لرفع شاشة واحدة أو حامل مخصص لعدة شاشات. مصنوع من صفيح مقصوص بالليزر ومثني، ويُجمّع بالثني أو البرشمة أو اللحام حسب النموذج. طلاء حراري باللون الذي تختاره ومقاسات حسب الطلب."
+      },
+      "materials": [
+        "acier",
+        "alu",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 3,
+        "w": 600,
+        "h": 250
+      },
+      "dims": {
+        "editable": true,
+        "min": 62,
+        "max": 3000
+      },
+      "complexity": 1.5,
+      "holes": 4,
+      "bends": 2,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "4-6",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=metal+monitor+stand+riser",
+        "https://www.pinterest.com/search/pins/?q=custom+metal+monitor+mount"
+      ]
+    },
+    {
+      "id": "pietement-table",
+      "category": "mobilier",
+      "shape": "table",
+      "featured": false,
+      "name": {
+        "fr": "Piètement de table & de bureau",
+        "en": "Table base & desk legs",
+        "ar": "قواعد وأرجل الطاولات والمكاتب"
+      },
+      "short": {
+        "fr": "Pieds et piètements pliés pour tables, bureaux et plateaux en bois.",
+        "en": "Folded legs and bases for tables, desks and wooden tops.",
+        "ar": "أرجل وقواعد مثنية للطاولات والمكاتب والأسطح الخشبية."
+      },
+      "desc": {
+        "fr": "Pieds et piètements pliés pour tables, bureaux et plateaux en bois. Fabriqué en tôle découpée au laser et pliée, assemblé par pliage, rivetage ou soudure selon le modèle. Finition thermolaquée au choix, dimensions sur mesure.",
+        "en": "Folded legs and bases for tables, desks and wooden tops. Made from laser-cut, folded sheet metal, assembled by folding, riveting or welding depending on the model. Powder-coat colour of your choice, made to measure.",
+        "ar": "أرجل وقواعد مثنية للطاولات والمكاتب والأسطح الخشبية. مصنوع من صفيح مقصوص بالليزر ومثني، ويُجمّع بالثني أو البرشمة أو اللحام حسب النموذج. طلاء حراري باللون الذي تختاره ومقاسات حسب الطلب."
+      },
+      "materials": [
+        "acier",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 5,
+        "w": 700,
+        "h": 720
+      },
+      "dims": {
+        "editable": true,
+        "min": 175,
+        "max": 3000
+      },
+      "complexity": 2,
+      "holes": 8,
+      "bends": 2,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "5-7",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=laser+cut+metal+table+base",
+        "https://www.pinterest.com/search/pins/?q=folded+metal+desk+frame"
+      ]
+    },
+    {
+      "id": "casier-bouteilles",
+      "category": "mobilier",
+      "shape": "rack",
+      "featured": false,
+      "name": {
+        "fr": "Casier à bouteilles mural",
+        "en": "Wall bottle rack",
+        "ar": "رفوف القوارير الجدارية"
+      },
+      "short": {
+        "fr": "Range-bouteilles mural découpé pour la cuisine ou le cellier.",
+        "en": "Cut wall-mounted bottle rack for the kitchen or pantry.",
+        "ar": "رف قوارير جداري مقصوص للمطبخ أو المخزن."
+      },
+      "desc": {
+        "fr": "Range-bouteilles mural découpé pour la cuisine ou le cellier. Fabriqué en tôle découpée au laser et pliée, assemblé par pliage, rivetage ou soudure selon le modèle. Finition thermolaquée au choix, dimensions sur mesure.",
+        "en": "Cut wall-mounted bottle rack for the kitchen or pantry. Made from laser-cut, folded sheet metal, assembled by folding, riveting or welding depending on the model. Powder-coat colour of your choice, made to measure.",
+        "ar": "رف قوارير جداري مقصوص للمطبخ أو المخزن. مصنوع من صفيح مقصوص بالليزر ومثني، ويُجمّع بالثني أو البرشمة أو اللحام حسب النموذج. طلاء حراري باللون الذي تختاره ومقاسات حسب الطلب."
+      },
+      "materials": [
+        "acier",
+        "alu",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 2,
+        "w": 600,
+        "h": 600
+      },
+      "dims": {
+        "editable": true,
+        "min": 150,
+        "max": 3000
+      },
+      "complexity": 4,
+      "holes": 12,
+      "bends": 2,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "5-7",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=laser+cut+metal+wine+rack"
+      ]
+    },
+    {
+      "id": "lit-metal",
+      "category": "mobilier",
+      "shape": "table",
+      "featured": false,
+      "name": {
+        "fr": "Cadre de lit en métal",
+        "en": "Metal bed frame",
+        "ar": "أسرة بهيكل معدني"
+      },
+      "short": {
+        "fr": "Structure de lit plateforme moderne, assemblée par pliage et boulonnage.",
+        "en": "Modern platform bed frame, folded and bolted together.",
+        "ar": "هيكل سرير عصري يُجمّع بالثني والبراغي."
+      },
+      "desc": {
+        "fr": "Structure de lit plateforme moderne, assemblée par pliage et boulonnage. Fabriqué en tôle découpée au laser et pliée, assemblé par pliage, rivetage ou soudure selon le modèle. Finition thermolaquée au choix, dimensions sur mesure.",
+        "en": "Modern platform bed frame, folded and bolted together. Made from laser-cut, folded sheet metal, assembled by folding, riveting or welding depending on the model. Powder-coat colour of your choice, made to measure.",
+        "ar": "هيكل سرير عصري يُجمّع بالثني والبراغي. مصنوع من صفيح مقصوص بالليزر ومثني، ويُجمّع بالثني أو البرشمة أو اللحام حسب النموذج. طلاء حراري باللون الذي تختاره ومقاسات حسب الطلب."
+      },
+      "materials": [
+        "acier",
+        "alu",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 3,
+        "w": 2000,
+        "h": 1600
+      },
+      "dims": {
+        "editable": true,
+        "min": 400,
+        "max": 3000
+      },
+      "complexity": 2,
+      "holes": 12,
+      "bends": 6,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "10-15",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=metal+platform+bed+frame"
+      ]
+    },
+    {
+      "id": "porte-manteau-entree",
+      "category": "mobilier",
+      "shape": "rack",
+      "featured": false,
+      "name": {
+        "fr": "Porte-manteaux & meuble d’entrée",
+        "en": "Entryway coat rack",
+        "ar": "حوامل المعاطف وخزائن المدخل"
+      },
+      "short": {
+        "fr": "Patères et rangements muraux pour l’entrée : manteaux, sacs, clés.",
+        "en": "Wall hooks and storage for the entrance: coats, bags, keys.",
+        "ar": "علاقات ورفوف جدارية للمدخل: معاطف وحقائب ومفاتيح."
+      },
+      "desc": {
+        "fr": "Patères et rangements muraux pour l’entrée : manteaux, sacs, clés. Fabriqué en tôle découpée au laser et pliée, assemblé par pliage, rivetage ou soudure selon le modèle. Finition thermolaquée au choix, dimensions sur mesure.",
+        "en": "Wall hooks and storage for the entrance: coats, bags, keys. Made from laser-cut, folded sheet metal, assembled by folding, riveting or welding depending on the model. Powder-coat colour of your choice, made to measure.",
+        "ar": "علاقات ورفوف جدارية للمدخل: معاطف وحقائب ومفاتيح. مصنوع من صفيح مقصوص بالليزر ومثني، ويُجمّع بالثني أو البرشمة أو اللحام حسب النموذج. طلاء حراري باللون الذي تختاره ومقاسات حسب الطلب."
+      },
+      "materials": [
+        "acier",
+        "alu",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 2,
+        "w": 800,
+        "h": 400
+      },
+      "dims": {
+        "editable": true,
+        "min": 100,
+        "max": 3000
+      },
+      "complexity": 3,
+      "holes": 6,
+      "bends": 2,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "4-6",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=metal+entryway+coat+rack",
+        "https://www.pinterest.com/search/pins/?q=laser+cut+coat+rack+wall"
+      ]
+    },
+    {
+      "id": "range-vinyles",
+      "category": "mobilier",
+      "shape": "rack",
+      "featured": false,
+      "name": {
+        "fr": "Range-vinyles & porte-revues",
+        "en": "Vinyl & magazine holder",
+        "ar": "حوامل الأسطوانات والمجلات"
+      },
+      "short": {
+        "fr": "Support plié pour disques vinyles, magazines ou livres.",
+        "en": "Folded holder for vinyl records, magazines or books.",
+        "ar": "حامل مثني للأسطوانات والمجلات والكتب."
+      },
+      "desc": {
+        "fr": "Support plié pour disques vinyles, magazines ou livres. Fabriqué en tôle découpée au laser et pliée, assemblé par pliage, rivetage ou soudure selon le modèle. Finition thermolaquée au choix, dimensions sur mesure.",
+        "en": "Folded holder for vinyl records, magazines or books. Made from laser-cut, folded sheet metal, assembled by folding, riveting or welding depending on the model. Powder-coat colour of your choice, made to measure.",
+        "ar": "حامل مثني للأسطوانات والمجلات والكتب. مصنوع من صفيح مقصوص بالليزر ومثني، ويُجمّع بالثني أو البرشمة أو اللحام حسب النموذج. طلاء حراري باللون الذي تختاره ومقاسات حسب الطلب."
+      },
+      "materials": [
+        "acier",
+        "alu",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 2,
+        "w": 400,
+        "h": 350
+      },
+      "dims": {
+        "editable": true,
+        "min": 88,
+        "max": 3000
+      },
+      "complexity": 2,
+      "holes": 4,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "4-6",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=sheet+metal+vinyl+storage"
+      ]
+    },
+    {
+      "id": "tableau-mural-3d",
+      "category": "deco",
+      "shape": "panel",
+      "featured": false,
+      "name": {
+        "fr": "Tableau mural multicouche",
+        "en": "Layered metal wall art",
+        "ar": "لوحات جدارية متعددة الطبقات"
+      },
+      "short": {
+        "fr": "Œuvre murale en plusieurs couches décalées pour un effet de profondeur.",
+        "en": "Wall art in several offset layers for a sense of depth.",
+        "ar": "لوحة جدارية بعدة طبقات متباعدة تعطي إحساساً بالعمق."
+      },
+      "desc": {
+        "fr": "Œuvre murale en plusieurs couches décalées pour un effet de profondeur. Motif découpé au laser avec précision, finition thermolaquée, brossée ou patinée. Votre motif, texte ou logo peut être intégré.",
+        "en": "Wall art in several offset layers for a sense of depth. Precisely laser-cut pattern with a powder-coated, brushed or patinated finish. Your own pattern, text or logo can be included.",
+        "ar": "لوحة جدارية بعدة طبقات متباعدة تعطي إحساساً بالعمق. نقش مقصوص بالليزر بدقة مع تشطيب مطلي أو مصقول أو معتق. يمكن إدراج نقشك أو نصك أو شعارك."
+      },
+      "materials": [
+        "acier",
+        "corten",
+        "inox304",
+        "laiton",
+        "cuivre"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 2,
+        "w": 1000,
+        "h": 700
+      },
+      "dims": {
+        "editable": true,
+        "min": 175,
+        "max": 3000
+      },
+      "complexity": 10,
+      "holes": 4,
+      "bends": 0,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "5-8",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=3d+layered+laser+cut+metal+art"
+      ]
+    },
+    {
+      "id": "horloge-murale",
+      "category": "deco",
+      "shape": "flange",
+      "featured": false,
+      "name": {
+        "fr": "Grande horloge murale",
+        "en": "Large wall clock",
+        "ar": "ساعات حائط كبيرة"
+      },
+      "short": {
+        "fr": "Cadran découpé au laser, prêt à recevoir le mécanisme.",
+        "en": "Laser-cut dial, ready to take the clock movement.",
+        "ar": "مينا مقصوص بالليزر جاهز لتركيب آلية الساعة."
+      },
+      "desc": {
+        "fr": "Cadran découpé au laser, prêt à recevoir le mécanisme. Motif découpé au laser avec précision, finition thermolaquée, brossée ou patinée. Votre motif, texte ou logo peut être intégré.",
+        "en": "Laser-cut dial, ready to take the clock movement. Precisely laser-cut pattern with a powder-coated, brushed or patinated finish. Your own pattern, text or logo can be included.",
+        "ar": "مينا مقصوص بالليزر جاهز لتركيب آلية الساعة. نقش مقصوص بالليزر بدقة مع تشطيب مطلي أو مصقول أو معتق. يمكن إدراج نقشك أو نصك أو شعارك."
+      },
+      "materials": [
+        "acier",
+        "corten",
+        "inox304",
+        "laiton",
+        "cuivre"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 2,
+        "w": 600,
+        "h": 600
+      },
+      "dims": {
+        "editable": true,
+        "min": 150,
+        "max": 3000,
+        "square": true
+      },
+      "complexity": 6,
+      "holes": 1,
+      "bends": 0,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "4-6",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=laser+cut+metal+wall+clock"
+      ]
+    },
+    {
+      "id": "suspension-lustre",
+      "category": "deco",
+      "shape": "lamp",
+      "featured": true,
+      "name": {
+        "fr": "Suspension & lustre ajouré",
+        "en": "Patterned pendant light",
+        "ar": "مصابيح وثريات معلقة"
+      },
+      "short": {
+        "fr": "Abat-jour découpé qui projette des motifs lumineux au plafond et aux murs.",
+        "en": "Cut lampshade that throws light patterns on the ceiling and walls.",
+        "ar": "غطاء مصباح مقصوص يعكس نقوش الضوء على السقف والجدران."
+      },
+      "desc": {
+        "fr": "Abat-jour découpé qui projette des motifs lumineux au plafond et aux murs. Motif découpé au laser avec précision, finition thermolaquée, brossée ou patinée. Votre motif, texte ou logo peut être intégré.",
+        "en": "Cut lampshade that throws light patterns on the ceiling and walls. Precisely laser-cut pattern with a powder-coated, brushed or patinated finish. Your own pattern, text or logo can be included.",
+        "ar": "غطاء مصباح مقصوص يعكس نقوش الضوء على السقف والجدران. نقش مقصوص بالليزر بدقة مع تشطيب مطلي أو مصقول أو معتق. يمكن إدراج نقشك أو نصك أو شعارك."
+      },
+      "materials": [
+        "acier",
+        "alu",
+        "laiton",
+        "cuivre"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 1,
+        "w": 600,
+        "h": 600
+      },
+      "dims": {
+        "editable": true,
+        "min": 150,
+        "max": 3000
+      },
+      "complexity": 7,
+      "holes": 1,
+      "bends": 6,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "5-8",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=laser+cut+metal+pendant+light"
+      ]
+    },
+    {
+      "id": "carte-monde",
+      "category": "deco",
+      "shape": "panel",
+      "featured": false,
+      "name": {
+        "fr": "Carte du monde murale",
+        "en": "World map wall art",
+        "ar": "خرائط العالم الجدارية"
+      },
+      "short": {
+        "fr": "Carte du monde ou de votre pays, découpée d’une seule pièce.",
+        "en": "Map of the world or your country, cut in a single piece.",
+        "ar": "خريطة العالم أو بلدك مقصوصة من قطعة واحدة."
+      },
+      "desc": {
+        "fr": "Carte du monde ou de votre pays, découpée d’une seule pièce. Motif découpé au laser avec précision, finition thermolaquée, brossée ou patinée. Votre motif, texte ou logo peut être intégré.",
+        "en": "Map of the world or your country, cut in a single piece. Precisely laser-cut pattern with a powder-coated, brushed or patinated finish. Your own pattern, text or logo can be included.",
+        "ar": "خريطة العالم أو بلدك مقصوصة من قطعة واحدة. نقش مقصوص بالليزر بدقة مع تشطيب مطلي أو مصقول أو معتق. يمكن إدراج نقشك أو نصك أو شعارك."
+      },
+      "materials": [
+        "acier",
+        "corten",
+        "inox304",
+        "laiton",
+        "cuivre"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 2,
+        "w": 1500,
+        "h": 750
+      },
+      "dims": {
+        "editable": true,
+        "min": 188,
+        "max": 3000
+      },
+      "complexity": 10,
+      "holes": 6,
+      "bends": 0,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "5-8",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=metal+world+map+wall+art"
+      ]
+    },
+    {
+      "id": "applique-murale",
+      "category": "deco",
+      "shape": "lamp",
+      "featured": false,
+      "name": {
+        "fr": "Applique murale",
+        "en": "Wall sconce",
+        "ar": "أبليكات إنارة جدارية"
+      },
+      "short": {
+        "fr": "Applique ajourée qui diffuse une lumière douce et décorative.",
+        "en": "Patterned sconce that gives soft, decorative light.",
+        "ar": "إنارة جدارية مخرمة تعطي ضوءاً هادئاً وزخرفياً."
+      },
+      "desc": {
+        "fr": "Applique ajourée qui diffuse une lumière douce et décorative. Motif découpé au laser avec précision, finition thermolaquée, brossée ou patinée. Votre motif, texte ou logo peut être intégré.",
+        "en": "Patterned sconce that gives soft, decorative light. Precisely laser-cut pattern with a powder-coated, brushed or patinated finish. Your own pattern, text or logo can be included.",
+        "ar": "إنارة جدارية مخرمة تعطي ضوءاً هادئاً وزخرفياً. نقش مقصوص بالليزر بدقة مع تشطيب مطلي أو مصقول أو معتق. يمكن إدراج نقشك أو نصك أو شعارك."
+      },
+      "materials": [
+        "acier",
+        "alu",
+        "laiton",
+        "cuivre"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 1.5,
+        "w": 300,
+        "h": 400
+      },
+      "dims": {
+        "editable": true,
+        "min": 75,
+        "max": 3000
+      },
+      "complexity": 5,
+      "holes": 2,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "4-6",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=laser+cut+wall+sconce"
+      ]
+    },
+    {
+      "id": "tete-de-lit",
+      "category": "deco",
+      "shape": "panel",
+      "featured": false,
+      "name": {
+        "fr": "Tête de lit décorative",
+        "en": "Decorative headboard",
+        "ar": "رؤوس أسرة ديكورية"
+      },
+      "short": {
+        "fr": "Tête de lit découpée au motif de votre choix, fixée au mur ou au lit.",
+        "en": "Headboard cut in the pattern you choose, fixed to the wall or bed.",
+        "ar": "رأس سرير مقصوص بالنقش الذي تختاره، يثبت على الجدار أو السرير."
+      },
+      "desc": {
+        "fr": "Tête de lit découpée au motif de votre choix, fixée au mur ou au lit. Motif découpé au laser avec précision, finition thermolaquée, brossée ou patinée. Votre motif, texte ou logo peut être intégré.",
+        "en": "Headboard cut in the pattern you choose, fixed to the wall or bed. Precisely laser-cut pattern with a powder-coated, brushed or patinated finish. Your own pattern, text or logo can be included.",
+        "ar": "رأس سرير مقصوص بالنقش الذي تختاره، يثبت على الجدار أو السرير. نقش مقصوص بالليزر بدقة مع تشطيب مطلي أو مصقول أو معتق. يمكن إدراج نقشك أو نصك أو شعارك."
+      },
+      "materials": [
+        "acier",
+        "corten",
+        "inox304",
+        "laiton",
+        "cuivre"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 2,
+        "w": 1600,
+        "h": 900
+      },
+      "dims": {
+        "editable": true,
+        "min": 225,
+        "max": 3000
+      },
+      "complexity": 8,
+      "holes": 6,
+      "bends": 0,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "5-8",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=laser+cut+headboard"
+      ]
+    },
+    {
+      "id": "cadre-miroir",
+      "category": "deco",
+      "shape": "frame",
+      "featured": false,
+      "name": {
+        "fr": "Cadre de miroir géométrique",
+        "en": "Geometric mirror frame",
+        "ar": "إطارات مرايا هندسية"
+      },
+      "short": {
+        "fr": "Cadre découpé qui entoure un miroir de forme ronde, ovale ou libre.",
+        "en": "Cut frame around a round, oval or free-form mirror.",
+        "ar": "إطار مقصوص حول مرآة دائرية أو بيضوية أو بشكل حر."
+      },
+      "desc": {
+        "fr": "Cadre découpé qui entoure un miroir de forme ronde, ovale ou libre. Motif découpé au laser avec précision, finition thermolaquée, brossée ou patinée. Votre motif, texte ou logo peut être intégré.",
+        "en": "Cut frame around a round, oval or free-form mirror. Precisely laser-cut pattern with a powder-coated, brushed or patinated finish. Your own pattern, text or logo can be included.",
+        "ar": "إطار مقصوص حول مرآة دائرية أو بيضوية أو بشكل حر. نقش مقصوص بالليزر بدقة مع تشطيب مطلي أو مصقول أو معتق. يمكن إدراج نقشك أو نصك أو شعارك."
+      },
+      "materials": [
+        "acier",
+        "corten",
+        "inox304",
+        "laiton",
+        "cuivre"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 2,
+        "w": 700,
+        "h": 900
+      },
+      "dims": {
+        "editable": true,
+        "min": 175,
+        "max": 3000
+      },
+      "complexity": 5,
+      "holes": 4,
+      "bends": 0,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "4-6",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=laser+cut+metal+mirror+frame"
+      ]
+    },
+    {
+      "id": "calligraphie-islamique",
+      "category": "deco",
+      "shape": "panel",
+      "featured": true,
+      "name": {
+        "fr": "Calligraphie & motifs islamiques",
+        "en": "Islamic calligraphy & patterns",
+        "ar": "لوحات الخط العربي والزخارف الإسلامية"
+      },
+      "short": {
+        "fr": "Versets, noms ou motifs géométriques islamiques découpés avec finesse.",
+        "en": "Verses, names or Islamic geometric patterns, finely cut.",
+        "ar": "آيات وأسماء وزخارف هندسية إسلامية مقصوصة بدقة."
+      },
+      "desc": {
+        "fr": "Versets, noms ou motifs géométriques islamiques découpés avec finesse. Motif découpé au laser avec précision, finition thermolaquée, brossée ou patinée. Votre motif, texte ou logo peut être intégré.",
+        "en": "Verses, names or Islamic geometric patterns, finely cut. Precisely laser-cut pattern with a powder-coated, brushed or patinated finish. Your own pattern, text or logo can be included.",
+        "ar": "آيات وأسماء وزخارف هندسية إسلامية مقصوصة بدقة. نقش مقصوص بالليزر بدقة مع تشطيب مطلي أو مصقول أو معتق. يمكن إدراج نقشك أو نصك أو شعارك."
+      },
+      "materials": [
+        "acier",
+        "corten",
+        "inox304",
+        "laiton",
+        "cuivre"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 2,
+        "w": 1000,
+        "h": 500
+      },
+      "dims": {
+        "editable": true,
+        "min": 125,
+        "max": 3000
+      },
+      "complexity": 10,
+      "holes": 4,
+      "bends": 0,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "5-8",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=islamic+calligraphy+metal+wall+art"
+      ]
+    },
+    {
+      "id": "sculpture-low-poly",
+      "category": "deco",
+      "shape": "box",
+      "featured": false,
+      "name": {
+        "fr": "Sculpture animale low-poly",
+        "en": "Low-poly animal sculpture",
+        "ar": "مجسمات حيوانات ثلاثية الأبعاد"
+      },
+      "short": {
+        "fr": "Sculpture à facettes obtenue par pliage de tôle découpée.",
+        "en": "Faceted sculpture made by folding cut sheet metal.",
+        "ar": "مجسم متعدد الأوجه يصنع بثني الصفيح المقصوص."
+      },
+      "desc": {
+        "fr": "Sculpture à facettes obtenue par pliage de tôle découpée. Motif découpé au laser avec précision, finition thermolaquée, brossée ou patinée. Votre motif, texte ou logo peut être intégré.",
+        "en": "Faceted sculpture made by folding cut sheet metal. Precisely laser-cut pattern with a powder-coated, brushed or patinated finish. Your own pattern, text or logo can be included.",
+        "ar": "مجسم متعدد الأوجه يصنع بثني الصفيح المقصوص. نقش مقصوص بالليزر بدقة مع تشطيب مطلي أو مصقول أو معتق. يمكن إدراج نقشك أو نصك أو شعارك."
+      },
+      "materials": [
+        "acier",
+        "corten",
+        "inox304",
+        "laiton",
+        "cuivre"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 1.5,
+        "w": 600,
+        "h": 500
+      },
+      "dims": {
+        "editable": true,
+        "min": 125,
+        "max": 3000
+      },
+      "complexity": 6,
+      "holes": 0,
+      "bends": 12,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "7-10",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=low+poly+metal+sculpture"
+      ]
+    },
+    {
+      "id": "photophore",
+      "category": "deco",
+      "shape": "lamp",
+      "featured": false,
+      "name": {
+        "fr": "Photophore & bougeoir",
+        "en": "Lantern & candle holder",
+        "ar": "حوامل الشموع الديكورية"
+      },
+      "short": {
+        "fr": "Lanterne ajourée qui dessine des ombres autour de la bougie.",
+        "en": "Patterned lantern that casts shadows around the candle.",
+        "ar": "فانوس مخرم يرسم الظلال حول الشمعة."
+      },
+      "desc": {
+        "fr": "Lanterne ajourée qui dessine des ombres autour de la bougie. Motif découpé au laser avec précision, finition thermolaquée, brossée ou patinée. Votre motif, texte ou logo peut être intégré.",
+        "en": "Patterned lantern that casts shadows around the candle. Precisely laser-cut pattern with a powder-coated, brushed or patinated finish. Your own pattern, text or logo can be included.",
+        "ar": "فانوس مخرم يرسم الظلال حول الشمعة. نقش مقصوص بالليزر بدقة مع تشطيب مطلي أو مصقول أو معتق. يمكن إدراج نقشك أو نصك أو شعارك."
+      },
+      "materials": [
+        "acier",
+        "corten",
+        "inox304",
+        "laiton",
+        "cuivre"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 1,
+        "w": 250,
+        "h": 300
+      },
+      "dims": {
+        "editable": true,
+        "min": 62,
+        "max": 3000
+      },
+      "complexity": 5,
+      "holes": 0,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "3-5",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=laser+cut+candle+holder"
+      ]
+    },
+    {
+      "id": "lampe-bureau",
+      "category": "deco",
+      "shape": "lamp",
+      "featured": false,
+      "name": {
+        "fr": "Lampe de bureau en tôle pliée",
+        "en": "Folded metal desk lamp",
+        "ar": "مصابيح مكتبية من الصفيح المثني"
+      },
+      "short": {
+        "fr": "Lampe à poser aux lignes pliées, pour bureau ou chevet.",
+        "en": "Table lamp with folded lines, for a desk or bedside.",
+        "ar": "مصباح طاولة بخطوط مثنية للمكتب أو جانب السرير."
+      },
+      "desc": {
+        "fr": "Lampe à poser aux lignes pliées, pour bureau ou chevet. Motif découpé au laser avec précision, finition thermolaquée, brossée ou patinée. Votre motif, texte ou logo peut être intégré.",
+        "en": "Table lamp with folded lines, for a desk or bedside. Precisely laser-cut pattern with a powder-coated, brushed or patinated finish. Your own pattern, text or logo can be included.",
+        "ar": "مصباح طاولة بخطوط مثنية للمكتب أو جانب السرير. نقش مقصوص بالليزر بدقة مع تشطيب مطلي أو مصقول أو معتق. يمكن إدراج نقشك أو نصك أو شعارك."
+      },
+      "materials": [
+        "acier",
+        "alu",
+        "laiton",
+        "cuivre"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 1.5,
+        "w": 400,
+        "h": 300
+      },
+      "dims": {
+        "editable": true,
+        "min": 75,
+        "max": 3000
+      },
+      "complexity": 2,
+      "holes": 2,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "4-6",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=folded+sheet+metal+lamp"
+      ]
+    },
+    {
+      "id": "cadre-photo",
+      "category": "deco",
+      "shape": "frame",
+      "featured": false,
+      "name": {
+        "fr": "Cadre photo à poser",
+        "en": "Desktop photo frame",
+        "ar": "إطارات صور مكتبية"
+      },
+      "short": {
+        "fr": "Cadre photo découpé avec pied plié, personnalisable avec un nom ou une date.",
+        "en": "Cut photo frame with a folded stand, can carry a name or date.",
+        "ar": "إطار صور مقصوص بحامل مثني، يمكن إضافة اسم أو تاريخ."
+      },
+      "desc": {
+        "fr": "Cadre photo découpé avec pied plié, personnalisable avec un nom ou une date. Motif découpé au laser avec précision, finition thermolaquée, brossée ou patinée. Votre motif, texte ou logo peut être intégré.",
+        "en": "Cut photo frame with a folded stand, can carry a name or date. Precisely laser-cut pattern with a powder-coated, brushed or patinated finish. Your own pattern, text or logo can be included.",
+        "ar": "إطار صور مقصوص بحامل مثني، يمكن إضافة اسم أو تاريخ. نقش مقصوص بالليزر بدقة مع تشطيب مطلي أو مصقول أو معتق. يمكن إدراج نقشك أو نصك أو شعارك."
+      },
+      "materials": [
+        "acier",
+        "corten",
+        "inox304",
+        "laiton",
+        "cuivre"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 1.5,
+        "w": 250,
+        "h": 200
+      },
+      "dims": {
+        "editable": true,
+        "min": 50,
+        "max": 3000
+      },
+      "complexity": 3,
+      "holes": 0,
+      "bends": 2,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "3-5",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=metal+picture+frame+desktop"
+      ]
+    },
+    {
+      "id": "plafond-decoratif",
+      "category": "deco",
+      "shape": "grate",
+      "featured": false,
+      "name": {
+        "fr": "Dalle de faux plafond décorative",
+        "en": "Decorative ceiling panel",
+        "ar": "ألواح الأسقف المعلقة الزخرفية"
+      },
+      "short": {
+        "fr": "Dalles ajourées pour faux plafonds, éclairées par-dessus ou non.",
+        "en": "Patterned panels for suspended ceilings, with or without backlighting.",
+        "ar": "ألواح مخرمة للأسقف المعلقة، بإضاءة خلفية أو بدونها."
+      },
+      "desc": {
+        "fr": "Dalles ajourées pour faux plafonds, éclairées par-dessus ou non. Motif découpé au laser avec précision, finition thermolaquée, brossée ou patinée. Votre motif, texte ou logo peut être intégré.",
+        "en": "Patterned panels for suspended ceilings, with or without backlighting. Precisely laser-cut pattern with a powder-coated, brushed or patinated finish. Your own pattern, text or logo can be included.",
+        "ar": "ألواح مخرمة للأسقف المعلقة، بإضاءة خلفية أو بدونها. نقش مقصوص بالليزر بدقة مع تشطيب مطلي أو مصقول أو معتق. يمكن إدراج نقشك أو نصك أو شعارك."
+      },
+      "materials": [
+        "alu",
+        "acier"
+      ],
+      "defaults": {
+        "material": "alu",
+        "thickness": 1.5,
+        "w": 600,
+        "h": 600
+      },
+      "dims": {
+        "editable": true,
+        "min": 150,
+        "max": 3000
+      },
+      "complexity": 7,
+      "holes": 4,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "5-7",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=laser+cut+ceiling+panels"
+      ]
+    },
+    {
+      "id": "cache-radiateur",
+      "category": "deco",
+      "shape": "grate",
+      "featured": false,
+      "name": {
+        "fr": "Cache-radiateur ajouré",
+        "en": "Radiator cover",
+        "ar": "أغطية الرادياتير"
+      },
+      "short": {
+        "fr": "Habillage décoratif qui laisse passer la chaleur.",
+        "en": "Decorative cover that lets the heat through.",
+        "ar": "غطاء زخرفي يسمح بمرور الحرارة."
+      },
+      "desc": {
+        "fr": "Habillage décoratif qui laisse passer la chaleur. Motif découpé au laser avec précision, finition thermolaquée, brossée ou patinée. Votre motif, texte ou logo peut être intégré.",
+        "en": "Decorative cover that lets the heat through. Precisely laser-cut pattern with a powder-coated, brushed or patinated finish. Your own pattern, text or logo can be included.",
+        "ar": "غطاء زخرفي يسمح بمرور الحرارة. نقش مقصوص بالليزر بدقة مع تشطيب مطلي أو مصقول أو معتق. يمكن إدراج نقشك أو نصك أو شعارك."
+      },
+      "materials": [
+        "acier",
+        "alu"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 1.5,
+        "w": 1000,
+        "h": 700
+      },
+      "dims": {
+        "editable": true,
+        "min": 175,
+        "max": 3000
+      },
+      "complexity": 6,
+      "holes": 4,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "5-7",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=laser+cut+radiator+cover"
+      ]
+    },
+    {
+      "id": "plateau-service",
+      "category": "deco",
+      "shape": "tray",
+      "featured": false,
+      "name": {
+        "fr": "Plateau de service à bords pliés",
+        "en": "Serving tray with folded edges",
+        "ar": "صواني تقديم بحواف مثنية"
+      },
+      "short": {
+        "fr": "Plateau aux bords relevés, avec poignées découpées.",
+        "en": "Tray with raised edges and cut-out handles.",
+        "ar": "صينية بحواف مرفوعة ومقابض مقصوصة."
+      },
+      "desc": {
+        "fr": "Plateau aux bords relevés, avec poignées découpées. Motif découpé au laser avec précision, finition thermolaquée, brossée ou patinée. Votre motif, texte ou logo peut être intégré.",
+        "en": "Tray with raised edges and cut-out handles. Precisely laser-cut pattern with a powder-coated, brushed or patinated finish. Your own pattern, text or logo can be included.",
+        "ar": "صينية بحواف مرفوعة ومقابض مقصوصة. نقش مقصوص بالليزر بدقة مع تشطيب مطلي أو مصقول أو معتق. يمكن إدراج نقشك أو نصك أو شعارك."
+      },
+      "materials": [
+        "inox304",
+        "acier",
+        "laiton",
+        "cuivre"
+      ],
+      "defaults": {
+        "material": "inox304",
+        "thickness": 1,
+        "w": 450,
+        "h": 300
+      },
+      "dims": {
+        "editable": true,
+        "min": 75,
+        "max": 3000
+      },
+      "complexity": 2,
+      "holes": 2,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "3-5",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=sheet+metal+serving+tray"
+      ]
+    },
+    {
+      "id": "lampadaire",
+      "category": "deco",
+      "shape": "lamp",
+      "featured": false,
+      "name": {
+        "fr": "Lampadaire ajouré",
+        "en": "Patterned floor lamp",
+        "ar": "مصابيح أرضية مخرمة"
+      },
+      "short": {
+        "fr": "Colonne lumineuse sur pied, motif découpé sur toute la hauteur.",
+        "en": "Free-standing light column with a pattern cut along its height.",
+        "ar": "عمود إنارة أرضي بنقش مقصوص على كامل طوله."
+      },
+      "desc": {
+        "fr": "Colonne lumineuse sur pied, motif découpé sur toute la hauteur. Motif découpé au laser avec précision, finition thermolaquée, brossée ou patinée. Votre motif, texte ou logo peut être intégré.",
+        "en": "Free-standing light column with a pattern cut along its height. Precisely laser-cut pattern with a powder-coated, brushed or patinated finish. Your own pattern, text or logo can be included.",
+        "ar": "عمود إنارة أرضي بنقش مقصوص على كامل طوله. نقش مقصوص بالليزر بدقة مع تشطيب مطلي أو مصقول أو معتق. يمكن إدراج نقشك أو نصك أو شعارك."
+      },
+      "materials": [
+        "acier",
+        "alu",
+        "laiton",
+        "cuivre"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 1.5,
+        "w": 300,
+        "h": 1500
+      },
+      "dims": {
+        "editable": true,
+        "min": 75,
+        "max": 3000
+      },
+      "complexity": 6,
+      "holes": 2,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "5-8",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=laser+cut+floor+lamp"
+      ]
+    },
+    {
+      "id": "panneau-perfore",
+      "category": "rangement",
+      "shape": "grate",
+      "featured": false,
+      "name": {
+        "fr": "Panneau perforé modulaire",
+        "en": "Modular pegboard",
+        "ar": "ألواح تخزين مثقوبة"
+      },
+      "short": {
+        "fr": "Pegboard pour les outils de l’atelier ou les photos et notes à la maison.",
+        "en": "Pegboard for workshop tools, or photos and notes at home.",
+        "ar": "لوح مثقوب لأدوات الورشة أو للصور والملاحظات في البيت."
+      },
+      "desc": {
+        "fr": "Pegboard pour les outils de l’atelier ou les photos et notes à la maison. Tôle découpée au laser et pliée pour une structure rigide et légère. Perçages, fentes et dimensions adaptés à votre espace et à votre matériel.",
+        "en": "Pegboard for workshop tools, or photos and notes at home. Laser-cut and folded sheet metal for a stiff, light structure. Holes, slots and dimensions adapted to your space and equipment.",
+        "ar": "لوح مثقوب لأدوات الورشة أو للصور والملاحظات في البيت. صفيح مقصوص بالليزر ومثني لهيكل متين وخفيف. الثقوب والفتحات والمقاسات مكيفة مع مساحتك ومعداتك."
+      },
+      "materials": [
+        "acier",
+        "galva",
+        "alu"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 1.5,
+        "w": 1000,
+        "h": 600
+      },
+      "dims": {
+        "editable": true,
+        "min": 150,
+        "max": 3000
+      },
+      "complexity": 6,
+      "holes": 0,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "4-6",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=metal+pegboard+workshop",
+        "https://www.pinterest.com/search/pins/?q=metal+pegboard+wall+organizer"
+      ]
+    },
+    {
+      "id": "etagere-outils",
+      "category": "rangement",
+      "shape": "rack",
+      "featured": false,
+      "name": {
+        "fr": "Étagère & support d’outils d’atelier",
+        "en": "Workshop tool rack",
+        "ar": "رفوف تنظيم أدوات الورشة"
+      },
+      "short": {
+        "fr": "Supports pliés pour ranger outils électriques, clés et consommables.",
+        "en": "Folded holders for power tools, spanners and consumables.",
+        "ar": "حوامل مثنية للأدوات الكهربائية والمفاتيح والمستهلكات."
+      },
+      "desc": {
+        "fr": "Supports pliés pour ranger outils électriques, clés et consommables. Tôle découpée au laser et pliée pour une structure rigide et légère. Perçages, fentes et dimensions adaptés à votre espace et à votre matériel.",
+        "en": "Folded holders for power tools, spanners and consumables. Laser-cut and folded sheet metal for a stiff, light structure. Holes, slots and dimensions adapted to your space and equipment.",
+        "ar": "حوامل مثنية للأدوات الكهربائية والمفاتيح والمستهلكات. صفيح مقصوص بالليزر ومثني لهيكل متين وخفيف. الثقوب والفتحات والمقاسات مكيفة مع مساحتك ومعداتك."
+      },
+      "materials": [
+        "acier",
+        "galva",
+        "alu",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 1.5,
+        "w": 1000,
+        "h": 500
+      },
+      "dims": {
+        "editable": true,
+        "min": 125,
+        "max": 3000
+      },
+      "complexity": 2,
+      "holes": 8,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "4-6",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=sheet+metal+tool+organizer"
+      ]
+    },
+    {
+      "id": "chariot-atelier",
+      "category": "rangement",
+      "shape": "rack",
+      "featured": false,
+      "name": {
+        "fr": "Servante & chariot d’atelier",
+        "en": "Workshop utility cart",
+        "ar": "عربات الورشة المتحركة"
+      },
+      "short": {
+        "fr": "Chariot à roulettes avec plateaux à rebords pour l’atelier.",
+        "en": "Rolling cart with lipped trays for the workshop.",
+        "ar": "عربة بعجلات وصوانٍ بحواف للورشة."
+      },
+      "desc": {
+        "fr": "Chariot à roulettes avec plateaux à rebords pour l’atelier. Tôle découpée au laser et pliée pour une structure rigide et légère. Perçages, fentes et dimensions adaptés à votre espace et à votre matériel.",
+        "en": "Rolling cart with lipped trays for the workshop. Laser-cut and folded sheet metal for a stiff, light structure. Holes, slots and dimensions adapted to your space and equipment.",
+        "ar": "عربة بعجلات وصوانٍ بحواف للورشة. صفيح مقصوص بالليزر ومثني لهيكل متين وخفيف. الثقوب والفتحات والمقاسات مكيفة مع مساحتك ومعداتك."
+      },
+      "materials": [
+        "acier",
+        "galva",
+        "alu",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 2,
+        "w": 800,
+        "h": 900
+      },
+      "dims": {
+        "editable": true,
+        "min": 200,
+        "max": 3000
+      },
+      "complexity": 2,
+      "holes": 6,
+      "bends": 8,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "7-10",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=sheet+metal+utility+cart"
+      ]
+    },
+    {
+      "id": "organiseur-bureau",
+      "category": "rangement",
+      "shape": "tray",
+      "featured": false,
+      "name": {
+        "fr": "Organiseur de bureau",
+        "en": "Desk organizer",
+        "ar": "منظمات المكاتب"
+      },
+      "short": {
+        "fr": "Compartiments pliés pour stylos, téléphone et documents.",
+        "en": "Folded compartments for pens, phone and papers.",
+        "ar": "أقسام مثنية للأقلام والهاتف والأوراق."
+      },
+      "desc": {
+        "fr": "Compartiments pliés pour stylos, téléphone et documents. Tôle découpée au laser et pliée pour une structure rigide et légère. Perçages, fentes et dimensions adaptés à votre espace et à votre matériel.",
+        "en": "Folded compartments for pens, phone and papers. Laser-cut and folded sheet metal for a stiff, light structure. Holes, slots and dimensions adapted to your space and equipment.",
+        "ar": "أقسام مثنية للأقلام والهاتف والأوراق. صفيح مقصوص بالليزر ومثني لهيكل متين وخفيف. الثقوب والفتحات والمقاسات مكيفة مع مساحتك ومعداتك."
+      },
+      "materials": [
+        "acier",
+        "alu",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 1.5,
+        "w": 300,
+        "h": 200
+      },
+      "dims": {
+        "editable": true,
+        "min": 50,
+        "max": 3000
+      },
+      "complexity": 2,
+      "holes": 0,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "3-5",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=sheet+metal+desk+organizer"
+      ]
+    },
+    {
+      "id": "serre-livres",
+      "category": "rangement",
+      "shape": "bracket",
+      "featured": false,
+      "name": {
+        "fr": "Serre-livres découpés",
+        "en": "Laser-cut bookends",
+        "ar": "مساند الكتب"
+      },
+      "short": {
+        "fr": "Serre-livres pliés avec silhouette découpée de votre choix.",
+        "en": "Folded bookends with a cut silhouette of your choice.",
+        "ar": "مساند كتب مثنية بشكل مقصوص تختاره."
+      },
+      "desc": {
+        "fr": "Serre-livres pliés avec silhouette découpée de votre choix. Tôle découpée au laser et pliée pour une structure rigide et légère. Perçages, fentes et dimensions adaptés à votre espace et à votre matériel.",
+        "en": "Folded bookends with a cut silhouette of your choice. Laser-cut and folded sheet metal for a stiff, light structure. Holes, slots and dimensions adapted to your space and equipment.",
+        "ar": "مساند كتب مثنية بشكل مقصوص تختاره. صفيح مقصوص بالليزر ومثني لهيكل متين وخفيف. الثقوب والفتحات والمقاسات مكيفة مع مساحتك ومعداتك."
+      },
+      "materials": [
+        "acier",
+        "corten",
+        "laiton"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 2,
+        "w": 150,
+        "h": 200
+      },
+      "dims": {
+        "editable": true,
+        "min": 38,
+        "max": 3000
+      },
+      "complexity": 3,
+      "holes": 0,
+      "bends": 1,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "3-5",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=laser+cut+metal+bookends"
+      ]
+    },
+    {
+      "id": "bacs-empilables",
+      "category": "rangement",
+      "shape": "box",
+      "featured": false,
+      "name": {
+        "fr": "Bacs de rangement empilables",
+        "en": "Stackable storage bins",
+        "ar": "صناديق تخزين قابلة للتكديس"
+      },
+      "short": {
+        "fr": "Bacs pliés à bec frontal, empilables et accrochables.",
+        "en": "Folded bins with a front lip, stackable or wall-hung.",
+        "ar": "صناديق مثنية بمقدمة مفتوحة، قابلة للتكديس أو التعليق."
+      },
+      "desc": {
+        "fr": "Bacs pliés à bec frontal, empilables et accrochables. Tôle découpée au laser et pliée pour une structure rigide et légère. Perçages, fentes et dimensions adaptés à votre espace et à votre matériel.",
+        "en": "Folded bins with a front lip, stackable or wall-hung. Laser-cut and folded sheet metal for a stiff, light structure. Holes, slots and dimensions adapted to your space and equipment.",
+        "ar": "صناديق مثنية بمقدمة مفتوحة، قابلة للتكديس أو التعليق. صفيح مقصوص بالليزر ومثني لهيكل متين وخفيف. الثقوب والفتحات والمقاسات مكيفة مع مساحتك ومعداتك."
+      },
+      "materials": [
+        "acier",
+        "galva",
+        "alu",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 1,
+        "w": 400,
+        "h": 300
+      },
+      "dims": {
+        "editable": true,
+        "min": 75,
+        "max": 3000
+      },
+      "complexity": 1.5,
+      "holes": 0,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "4-6",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=stackable+metal+storage+bins"
+      ]
+    },
+    {
+      "id": "porte-cartes-presentoir",
+      "category": "rangement",
+      "shape": "stand",
+      "featured": false,
+      "name": {
+        "fr": "Porte-cartes & présentoir de comptoir",
+        "en": "Card holder & counter display",
+        "ar": "حوامل البطاقات وشاشات العرض المكتبي"
+      },
+      "short": {
+        "fr": "Petit présentoir plié pour cartes, flyers ou QR code, avec votre logo.",
+        "en": "Small folded display for cards, flyers or a QR code, with your logo.",
+        "ar": "حامل عرض صغير مثني للبطاقات أو المطويات أو رمز QR مع شعارك."
+      },
+      "desc": {
+        "fr": "Petit présentoir plié pour cartes, flyers ou QR code, avec votre logo. Tôle découpée au laser et pliée pour une structure rigide et légère. Perçages, fentes et dimensions adaptés à votre espace et à votre matériel.",
+        "en": "Small folded display for cards, flyers or a QR code, with your logo. Laser-cut and folded sheet metal for a stiff, light structure. Holes, slots and dimensions adapted to your space and equipment.",
+        "ar": "حامل عرض صغير مثني للبطاقات أو المطويات أو رمز QR مع شعارك. صفيح مقصوص بالليزر ومثني لهيكل متين وخفيف. الثقوب والفتحات والمقاسات مكيفة مع مساحتك ومعداتك."
+      },
+      "materials": [
+        "inox304",
+        "acier",
+        "laiton"
+      ],
+      "defaults": {
+        "material": "inox304",
+        "thickness": 1,
+        "w": 120,
+        "h": 80
+      },
+      "dims": {
+        "editable": true,
+        "min": 20,
+        "max": 3000
+      },
+      "complexity": 3,
+      "holes": 0,
+      "bends": 2,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "3-5",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=laser+cut+business+card+holder"
+      ]
+    },
+    {
+      "id": "presentoir-magasin",
+      "category": "rangement",
+      "shape": "rack",
+      "featured": false,
+      "name": {
+        "fr": "Présentoir & rayonnage de magasin",
+        "en": "Retail display stand",
+        "ar": "رفوف عرض المنتجات للمتاجر"
+      },
+      "short": {
+        "fr": "Rayonnages et présentoirs à votre image pour boutiques et showrooms.",
+        "en": "Branded shelving and displays for shops and showrooms.",
+        "ar": "رفوف وحوامل عرض بهوية علامتك للمحلات وصالات العرض."
+      },
+      "desc": {
+        "fr": "Rayonnages et présentoirs à votre image pour boutiques et showrooms. Tôle découpée au laser et pliée pour une structure rigide et légère. Perçages, fentes et dimensions adaptés à votre espace et à votre matériel.",
+        "en": "Branded shelving and displays for shops and showrooms. Laser-cut and folded sheet metal for a stiff, light structure. Holes, slots and dimensions adapted to your space and equipment.",
+        "ar": "رفوف وحوامل عرض بهوية علامتك للمحلات وصالات العرض. صفيح مقصوص بالليزر ومثني لهيكل متين وخفيف. الثقوب والفتحات والمقاسات مكيفة مع مساحتك ومعداتك."
+      },
+      "materials": [
+        "acier",
+        "galva",
+        "alu",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 1.5,
+        "w": 1000,
+        "h": 1800
+      },
+      "dims": {
+        "editable": true,
+        "min": 250,
+        "max": 3000
+      },
+      "complexity": 3,
+      "holes": 8,
+      "bends": 6,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "7-10",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=retail+sheet+metal+display"
+      ]
+    },
+    {
+      "id": "support-ordinateur-tablette",
+      "category": "rangement",
+      "shape": "stand",
+      "featured": false,
+      "name": {
+        "fr": "Support PC portable & tablette",
+        "en": "Laptop & tablet stand",
+        "ar": "حوامل الحاسوب المحمول والتابلت"
+      },
+      "short": {
+        "fr": "Support incliné et ventilé pour ordinateur portable, tablette ou chargeur.",
+        "en": "Tilted, ventilated stand for a laptop, tablet or charger.",
+        "ar": "حامل مائل ومهوّى للحاسوب المحمول أو التابلت أو الشاحن."
+      },
+      "desc": {
+        "fr": "Support incliné et ventilé pour ordinateur portable, tablette ou chargeur. Tôle découpée au laser et pliée pour une structure rigide et légère. Perçages, fentes et dimensions adaptés à votre espace et à votre matériel.",
+        "en": "Tilted, ventilated stand for a laptop, tablet or charger. Laser-cut and folded sheet metal for a stiff, light structure. Holes, slots and dimensions adapted to your space and equipment.",
+        "ar": "حامل مائل ومهوّى للحاسوب المحمول أو التابلت أو الشاحن. صفيح مقصوص بالليزر ومثني لهيكل متين وخفيف. الثقوب والفتحات والمقاسات مكيفة مع مساحتك ومعداتك."
+      },
+      "materials": [
+        "alu",
+        "acier"
+      ],
+      "defaults": {
+        "material": "alu",
+        "thickness": 3,
+        "w": 300,
+        "h": 250
+      },
+      "dims": {
+        "editable": true,
+        "min": 62,
+        "max": 3000
+      },
+      "complexity": 2,
+      "holes": 0,
+      "bends": 2,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "3-5",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=sheet+metal+laptop+stand",
+        "https://www.pinterest.com/search/pins/?q=metal+tablet+stand+holder"
+      ]
+    },
+    {
+      "id": "caisse-outils",
+      "category": "rangement",
+      "shape": "box",
+      "featured": false,
+      "name": {
+        "fr": "Caisse & coffre à outils",
+        "en": "Toolbox & equipment case",
+        "ar": "صناديق المعدات والأدوات"
+      },
+      "short": {
+        "fr": "Caisse pliée avec poignée et couvercle pour outils et matériel.",
+        "en": "Folded case with handle and lid for tools and equipment.",
+        "ar": "صندوق مثني بمقبض وغطاء للأدوات والمعدات."
+      },
+      "desc": {
+        "fr": "Caisse pliée avec poignée et couvercle pour outils et matériel. Tôle découpée au laser et pliée pour une structure rigide et légère. Perçages, fentes et dimensions adaptés à votre espace et à votre matériel.",
+        "en": "Folded case with handle and lid for tools and equipment. Laser-cut and folded sheet metal for a stiff, light structure. Holes, slots and dimensions adapted to your space and equipment.",
+        "ar": "صندوق مثني بمقبض وغطاء للأدوات والمعدات. صفيح مقصوص بالليزر ومثني لهيكل متين وخفيف. الثقوب والفتحات والمقاسات مكيفة مع مساحتك ومعداتك."
+      },
+      "materials": [
+        "acier",
+        "galva",
+        "alu",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 1.5,
+        "w": 500,
+        "h": 250
+      },
+      "dims": {
+        "editable": true,
+        "min": 62,
+        "max": 3000
+      },
+      "complexity": 2,
+      "holes": 4,
+      "bends": 6,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "5-7",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=sheet+metal+toolbox"
+      ]
+    },
+    {
+      "id": "goulotte-cables",
+      "category": "rangement",
+      "shape": "tray",
+      "featured": false,
+      "name": {
+        "fr": "Goulotte & chemin de câbles",
+        "en": "Cable tray",
+        "ar": "ممرات وحوامل الكابلات"
+      },
+      "short": {
+        "fr": "Goulotte à fixer sous un bureau ou au mur pour ranger câbles et multiprises.",
+        "en": "Tray fixed under a desk or on a wall to hold cables and power strips.",
+        "ar": "مجرى يثبت تحت المكتب أو على الجدار لتنظيم الكابلات والمقابس."
+      },
+      "desc": {
+        "fr": "Goulotte à fixer sous un bureau ou au mur pour ranger câbles et multiprises. Tôle découpée au laser et pliée pour une structure rigide et légère. Perçages, fentes et dimensions adaptés à votre espace et à votre matériel.",
+        "en": "Tray fixed under a desk or on a wall to hold cables and power strips. Laser-cut and folded sheet metal for a stiff, light structure. Holes, slots and dimensions adapted to your space and equipment.",
+        "ar": "مجرى يثبت تحت المكتب أو على الجدار لتنظيم الكابلات والمقابس. صفيح مقصوص بالليزر ومثني لهيكل متين وخفيف. الثقوب والفتحات والمقاسات مكيفة مع مساحتك ومعداتك."
+      },
+      "materials": [
+        "acier",
+        "galva",
+        "alu"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 1.5,
+        "w": 800,
+        "h": 150
+      },
+      "dims": {
+        "editable": true,
+        "min": 38,
+        "max": 3000
+      },
+      "complexity": 1.5,
+      "holes": 6,
+      "bends": 2,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "3-5",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=under+desk+cable+management+tray"
+      ]
+    },
+    {
+      "id": "rack-rouleaux",
+      "category": "rangement",
+      "shape": "rack",
+      "featured": false,
+      "name": {
+        "fr": "Rack pour rouleaux (tissu, papier, film)",
+        "en": "Roll storage rack",
+        "ar": "رفوف تخزين اللفائف"
+      },
+      "short": {
+        "fr": "Support mural ou au sol pour rouleaux de tissu, de papier ou de film.",
+        "en": "Wall or floor rack for rolls of fabric, paper or film.",
+        "ar": "حامل جداري أو أرضي للفائف القماش أو الورق أو الأفلام."
+      },
+      "desc": {
+        "fr": "Support mural ou au sol pour rouleaux de tissu, de papier ou de film. Tôle découpée au laser et pliée pour une structure rigide et légère. Perçages, fentes et dimensions adaptés à votre espace et à votre matériel.",
+        "en": "Wall or floor rack for rolls of fabric, paper or film. Laser-cut and folded sheet metal for a stiff, light structure. Holes, slots and dimensions adapted to your space and equipment.",
+        "ar": "حامل جداري أو أرضي للفائف القماش أو الورق أو الأفلام. صفيح مقصوص بالليزر ومثني لهيكل متين وخفيف. الثقوب والفتحات والمقاسات مكيفة مع مساحتك ومعداتك."
+      },
+      "materials": [
+        "acier",
+        "galva",
+        "alu",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 2,
+        "w": 1200,
+        "h": 600
+      },
+      "dims": {
+        "editable": true,
+        "min": 150,
+        "max": 3000
+      },
+      "complexity": 2,
+      "holes": 6,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "5-7",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=sheet+metal+rack+storage"
+      ]
+    },
+    {
+      "id": "classeur-metal",
+      "category": "rangement",
+      "shape": "box",
+      "featured": false,
+      "name": {
+        "fr": "Classeur & caisson à archives",
+        "en": "Filing cabinet & archive box",
+        "ar": "خزائن الأرشيف والملفات"
+      },
+      "short": {
+        "fr": "Caisson à tiroirs ou boîte d’archives en tôle pliée.",
+        "en": "Folded sheet-metal drawer unit or archive box.",
+        "ar": "خزانة بأدراج أو صندوق أرشيف من الصفيح المثني."
+      },
+      "desc": {
+        "fr": "Caisson à tiroirs ou boîte d’archives en tôle pliée. Tôle découpée au laser et pliée pour une structure rigide et légère. Perçages, fentes et dimensions adaptés à votre espace et à votre matériel.",
+        "en": "Folded sheet-metal drawer unit or archive box. Laser-cut and folded sheet metal for a stiff, light structure. Holes, slots and dimensions adapted to your space and equipment.",
+        "ar": "خزانة بأدراج أو صندوق أرشيف من الصفيح المثني. صفيح مقصوص بالليزر ومثني لهيكل متين وخفيف. الثقوب والفتحات والمقاسات مكيفة مع مساحتك ومعداتك."
+      },
+      "materials": [
+        "acier",
+        "galva",
+        "alu",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 1,
+        "w": 500,
+        "h": 700
+      },
+      "dims": {
+        "editable": true,
+        "min": 125,
+        "max": 3000
+      },
+      "complexity": 2,
+      "holes": 4,
+      "bends": 8,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "7-10",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=modern+metal+filing+cabinet"
+      ]
+    },
+    {
+      "id": "corbeille-bureau",
+      "category": "rangement",
+      "shape": "lamp",
+      "featured": false,
+      "name": {
+        "fr": "Corbeille à papier ajourée",
+        "en": "Patterned waste bin",
+        "ar": "سلال المهملات المكتبية"
+      },
+      "short": {
+        "fr": "Corbeille roulée et ajourée pour bureaux et boutiques.",
+        "en": "Rolled, patterned bin for offices and shops.",
+        "ar": "سلة ملفوفة ومخرمة للمكاتب والمحلات."
+      },
+      "desc": {
+        "fr": "Corbeille roulée et ajourée pour bureaux et boutiques. Tôle découpée au laser et pliée pour une structure rigide et légère. Perçages, fentes et dimensions adaptés à votre espace et à votre matériel.",
+        "en": "Rolled, patterned bin for offices and shops. Laser-cut and folded sheet metal for a stiff, light structure. Holes, slots and dimensions adapted to your space and equipment.",
+        "ar": "سلة ملفوفة ومخرمة للمكاتب والمحلات. صفيح مقصوص بالليزر ومثني لهيكل متين وخفيف. الثقوب والفتحات والمقاسات مكيفة مع مساحتك ومعداتك."
+      },
+      "materials": [
+        "acier",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 1,
+        "w": 300,
+        "h": 350
+      },
+      "dims": {
+        "editable": true,
+        "min": 75,
+        "max": 3000
+      },
+      "complexity": 5,
+      "holes": 0,
+      "bends": 2,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "3-5",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=laser+cut+waste+bin"
+      ]
+    },
+    {
+      "id": "rayonnage-lourd",
+      "category": "rangement",
+      "shape": "rack",
+      "featured": false,
+      "name": {
+        "fr": "Rayonnage d’entrepôt charge lourde",
+        "en": "Heavy-duty warehouse shelving",
+        "ar": "رفوف المخازن عالية التحمل"
+      },
+      "short": {
+        "fr": "Étagères pliées et renforcées pour stockage lourd en entrepôt.",
+        "en": "Folded, reinforced shelves for heavy warehouse storage.",
+        "ar": "رفوف مثنية ومقواة للتخزين الثقيل في المستودعات."
+      },
+      "desc": {
+        "fr": "Étagères pliées et renforcées pour stockage lourd en entrepôt. Tôle découpée au laser et pliée pour une structure rigide et légère. Perçages, fentes et dimensions adaptés à votre espace et à votre matériel.",
+        "en": "Folded, reinforced shelves for heavy warehouse storage. Laser-cut and folded sheet metal for a stiff, light structure. Holes, slots and dimensions adapted to your space and equipment.",
+        "ar": "رفوف مثنية ومقواة للتخزين الثقيل في المستودعات. صفيح مقصوص بالليزر ومثني لهيكل متين وخفيف. الثقوب والفتحات والمقاسات مكيفة مع مساحتك ومعداتك."
+      },
+      "materials": [
+        "acier",
+        "galva"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 2,
+        "w": 1200,
+        "h": 2000
+      },
+      "dims": {
+        "editable": true,
+        "min": 300,
+        "max": 3000
+      },
+      "complexity": 1.5,
+      "holes": 12,
+      "bends": 8,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "7-10",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=industrial+metal+shelving+units"
+      ]
+    },
+    {
+      "id": "support-bouteille-gaz",
+      "category": "maison",
+      "shape": "rack",
+      "featured": false,
+      "name": {
+        "fr": "Cage & chariot pour bouteille de gaz",
+        "en": "Gas bottle cage & trolley",
+        "ar": "حوامل وعربات قنينات الغاز"
+      },
+      "short": {
+        "fr": "Cage de rangement ou chariot à roulettes pour bouteilles de butane.",
+        "en": "Storage cage or wheeled trolley for butane bottles.",
+        "ar": "قفص تخزين أو عربة بعجلات لقنينات البوطا غاز."
+      },
+      "desc": {
+        "fr": "Cage de rangement ou chariot à roulettes pour bouteilles de butane. Pièce en tôle découpée et pliée, dans la matière adaptée à l’usage : inox pour la cuisine et la salle de bain, acier ou aluminium pour l’auto. Dimensions et fixations sur mesure.",
+        "en": "Storage cage or wheeled trolley for butane bottles. Cut and folded sheet-metal part in the right material for the job: stainless steel for kitchens and bathrooms, steel or aluminium for vehicles. Size and fixings made to measure.",
+        "ar": "قفص تخزين أو عربة بعجلات لقنينات البوطا غاز. قطعة من صفيح مقصوص ومثني بالمادة المناسبة للاستعمال: الإينوكس للمطبخ والحمام، والفولاذ أو الألومنيوم للسيارات. المقاسات والتثبيت حسب الطلب."
+      },
+      "materials": [
+        "acier",
+        "galva"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 2,
+        "w": 400,
+        "h": 900
+      },
+      "dims": {
+        "editable": true,
+        "min": 100,
+        "max": 3000
+      },
+      "complexity": 2,
+      "holes": 4,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "4-6",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=gas+bottle+metal+cage",
+        "https://www.pinterest.com/search/pins/?q=gas+bottle+trolley"
+      ]
+    },
+    {
+      "id": "blindage-sous-caisse",
+      "category": "maison",
+      "shape": "plate",
+      "featured": false,
+      "name": {
+        "fr": "Blindage de protection sous caisse",
+        "en": "Skid plate",
+        "ar": "صفائح حماية أسفل السيارة"
+      },
+      "short": {
+        "fr": "Plaque de protection moteur et réservoir pour 4x4 et véhicules de chantier.",
+        "en": "Engine and tank protection plate for 4x4s and site vehicles.",
+        "ar": "صفيحة لحماية المحرك والخزان لسيارات الدفع الرباعي والورش."
+      },
+      "desc": {
+        "fr": "Plaque de protection moteur et réservoir pour 4x4 et véhicules de chantier. Pièce en tôle découpée et pliée, dans la matière adaptée à l’usage : inox pour la cuisine et la salle de bain, acier ou aluminium pour l’auto. Dimensions et fixations sur mesure.",
+        "en": "Engine and tank protection plate for 4x4s and site vehicles. Cut and folded sheet-metal part in the right material for the job: stainless steel for kitchens and bathrooms, steel or aluminium for vehicles. Size and fixings made to measure.",
+        "ar": "صفيحة لحماية المحرك والخزان لسيارات الدفع الرباعي والورش. قطعة من صفيح مقصوص ومثني بالمادة المناسبة للاستعمال: الإينوكس للمطبخ والحمام، والفولاذ أو الألومنيوم للسيارات. المقاسات والتثبيت حسب الطلب."
+      },
+      "materials": [
+        "acier",
+        "alu"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 4,
+        "w": 700,
+        "h": 600
+      },
+      "dims": {
+        "editable": true,
+        "min": 150,
+        "max": 3000
+      },
+      "complexity": 2,
+      "holes": 8,
+      "bends": 2,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "4-6",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=laser+cut+skid+plate"
+      ]
+    },
+    {
+      "id": "amenagement-van",
+      "category": "maison",
+      "shape": "rack",
+      "featured": false,
+      "name": {
+        "fr": "Aménagement & étagères de fourgon",
+        "en": "Van shelving & fit-out",
+        "ar": "رفوف وتجهيز شاحنات الفان"
+      },
+      "short": {
+        "fr": "Étagères et bacs légers pour utilitaires d’artisans et vans aménagés.",
+        "en": "Light shelves and bins for trade vans and camper vans.",
+        "ar": "رفوف وصناديق خفيفة لشاحنات الحرفيين وشاحنات التخييم."
+      },
+      "desc": {
+        "fr": "Étagères et bacs légers pour utilitaires d’artisans et vans aménagés. Pièce en tôle découpée et pliée, dans la matière adaptée à l’usage : inox pour la cuisine et la salle de bain, acier ou aluminium pour l’auto. Dimensions et fixations sur mesure.",
+        "en": "Light shelves and bins for trade vans and camper vans. Cut and folded sheet-metal part in the right material for the job: stainless steel for kitchens and bathrooms, steel or aluminium for vehicles. Size and fixings made to measure.",
+        "ar": "رفوف وصناديق خفيفة لشاحنات الحرفيين وشاحنات التخييم. قطعة من صفيح مقصوص ومثني بالمادة المناسبة للاستعمال: الإينوكس للمطبخ والحمام، والفولاذ أو الألومنيوم للسيارات. المقاسات والتثبيت حسب الطلب."
+      },
+      "materials": [
+        "alu",
+        "acier"
+      ],
+      "defaults": {
+        "material": "alu",
+        "thickness": 1.5,
+        "w": 1000,
+        "h": 600
+      },
+      "dims": {
+        "editable": true,
+        "min": 150,
+        "max": 3000
+      },
+      "complexity": 2,
+      "holes": 8,
+      "bends": 6,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "7-10",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=van+sheet+metal+shelving"
+      ]
+    },
+    {
+      "id": "galerie-toit",
+      "category": "maison",
+      "shape": "panel",
+      "featured": false,
+      "name": {
+        "fr": "Galerie de toit",
+        "en": "Roof rack",
+        "ar": "حوامل الأمتعة العلوية للسيارات"
+      },
+      "short": {
+        "fr": "Plateau de toit ajouré et renforcé pour bagages et équipements.",
+        "en": "Patterned, reinforced roof platform for luggage and gear.",
+        "ar": "منصة سقف مخرمة ومقواة للأمتعة والمعدات."
+      },
+      "desc": {
+        "fr": "Plateau de toit ajouré et renforcé pour bagages et équipements. Pièce en tôle découpée et pliée, dans la matière adaptée à l’usage : inox pour la cuisine et la salle de bain, acier ou aluminium pour l’auto. Dimensions et fixations sur mesure.",
+        "en": "Patterned, reinforced roof platform for luggage and gear. Cut and folded sheet-metal part in the right material for the job: stainless steel for kitchens and bathrooms, steel or aluminium for vehicles. Size and fixings made to measure.",
+        "ar": "منصة سقف مخرمة ومقواة للأمتعة والمعدات. قطعة من صفيح مقصوص ومثني بالمادة المناسبة للاستعمال: الإينوكس للمطبخ والحمام، والفولاذ أو الألومنيوم للسيارات. المقاسات والتثبيت حسب الطلب."
+      },
+      "materials": [
+        "alu",
+        "acier"
+      ],
+      "defaults": {
+        "material": "alu",
+        "thickness": 3,
+        "w": 1400,
+        "h": 1200
+      },
+      "dims": {
+        "editable": true,
+        "min": 300,
+        "max": 3000
+      },
+      "complexity": 5,
+      "holes": 16,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "7-10",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=laser+cut+roof+rack"
+      ]
+    },
+    {
+      "id": "table-camping",
+      "category": "maison",
+      "shape": "table",
+      "featured": false,
+      "name": {
+        "fr": "Table de camping pliante",
+        "en": "Folding camping table",
+        "ar": "طاولات تخييم قابلة للطي"
+      },
+      "short": {
+        "fr": "Table légère qui se replie à plat pour le camping et le voyage.",
+        "en": "Light table that folds flat for camping and travel.",
+        "ar": "طاولة خفيفة تطوى بشكل مسطح للتخييم والسفر."
+      },
+      "desc": {
+        "fr": "Table légère qui se replie à plat pour le camping et le voyage. Pièce en tôle découpée et pliée, dans la matière adaptée à l’usage : inox pour la cuisine et la salle de bain, acier ou aluminium pour l’auto. Dimensions et fixations sur mesure.",
+        "en": "Light table that folds flat for camping and travel. Cut and folded sheet-metal part in the right material for the job: stainless steel for kitchens and bathrooms, steel or aluminium for vehicles. Size and fixings made to measure.",
+        "ar": "طاولة خفيفة تطوى بشكل مسطح للتخييم والسفر. قطعة من صفيح مقصوص ومثني بالمادة المناسبة للاستعمال: الإينوكس للمطبخ والحمام، والفولاذ أو الألومنيوم للسيارات. المقاسات والتثبيت حسب الطلب."
+      },
+      "materials": [
+        "alu",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "alu",
+        "thickness": 2,
+        "w": 600,
+        "h": 400
+      },
+      "dims": {
+        "editable": true,
+        "min": 100,
+        "max": 3000
+      },
+      "complexity": 2,
+      "holes": 4,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "5-7",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=foldable+camping+table+metal"
+      ]
+    },
+    {
+      "id": "cuisine-exterieure",
+      "category": "maison",
+      "shape": "box",
+      "featured": false,
+      "name": {
+        "fr": "Portes & façades de cuisine extérieure",
+        "en": "Outdoor kitchen doors & frames",
+        "ar": "أبواب وإطارات المطابخ الخارجية"
+      },
+      "short": {
+        "fr": "Portes, cadres et façades inox pour cuisines d’été et barbecues maçonnés.",
+        "en": "Stainless doors, frames and fronts for outdoor kitchens and built-in BBQs.",
+        "ar": "أبواب وإطارات وواجهات من الإينوكس للمطابخ الخارجية والشوايات المبنية."
+      },
+      "desc": {
+        "fr": "Portes, cadres et façades inox pour cuisines d’été et barbecues maçonnés. Pièce en tôle découpée et pliée, dans la matière adaptée à l’usage : inox pour la cuisine et la salle de bain, acier ou aluminium pour l’auto. Dimensions et fixations sur mesure.",
+        "en": "Stainless doors, frames and fronts for outdoor kitchens and built-in BBQs. Cut and folded sheet-metal part in the right material for the job: stainless steel for kitchens and bathrooms, steel or aluminium for vehicles. Size and fixings made to measure.",
+        "ar": "أبواب وإطارات وواجهات من الإينوكس للمطابخ الخارجية والشوايات المبنية. قطعة من صفيح مقصوص ومثني بالمادة المناسبة للاستعمال: الإينوكس للمطبخ والحمام، والفولاذ أو الألومنيوم للسيارات. المقاسات والتثبيت حسب الطلب."
+      },
+      "materials": [
+        "inox304",
+        "inox316",
+        "acier"
+      ],
+      "defaults": {
+        "material": "inox304",
+        "thickness": 1.5,
+        "w": 600,
+        "h": 800
+      },
+      "dims": {
+        "editable": true,
+        "min": 150,
+        "max": 3000
+      },
+      "complexity": 2,
+      "holes": 4,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "7-10",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=outdoor+kitchen+metal+doors"
+      ]
+    },
+    {
+      "id": "egouttoir",
+      "category": "maison",
+      "shape": "rack",
+      "featured": false,
+      "name": {
+        "fr": "Égouttoir à vaisselle",
+        "en": "Dish drying rack",
+        "ar": "رفوف تجفيف الأطباق"
+      },
+      "short": {
+        "fr": "Égouttoir inox plié et ajouré, à poser ou à fixer au mur.",
+        "en": "Folded, slotted stainless dish rack, free-standing or wall-mounted.",
+        "ar": "رف تجفيف أطباق من الإينوكس مثني ومخرم، أرضي أو جداري."
+      },
+      "desc": {
+        "fr": "Égouttoir inox plié et ajouré, à poser ou à fixer au mur. Pièce en tôle découpée et pliée, dans la matière adaptée à l’usage : inox pour la cuisine et la salle de bain, acier ou aluminium pour l’auto. Dimensions et fixations sur mesure.",
+        "en": "Folded, slotted stainless dish rack, free-standing or wall-mounted. Cut and folded sheet-metal part in the right material for the job: stainless steel for kitchens and bathrooms, steel or aluminium for vehicles. Size and fixings made to measure.",
+        "ar": "رف تجفيف أطباق من الإينوكس مثني ومخرم، أرضي أو جداري. قطعة من صفيح مقصوص ومثني بالمادة المناسبة للاستعمال: الإينوكس للمطبخ والحمام، والفولاذ أو الألومنيوم للسيارات. المقاسات والتثبيت حسب الطلب."
+      },
+      "materials": [
+        "inox304",
+        "inox316",
+        "alu"
+      ],
+      "defaults": {
+        "material": "inox304",
+        "thickness": 1.5,
+        "w": 450,
+        "h": 300
+      },
+      "dims": {
+        "editable": true,
+        "min": 75,
+        "max": 3000
+      },
+      "complexity": 4,
+      "holes": 0,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "3-5",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=metal+dish+drying+rack"
+      ]
+    },
+    {
+      "id": "etagere-epices",
+      "category": "maison",
+      "shape": "shelf",
+      "featured": false,
+      "name": {
+        "fr": "Étagère à épices & barre à ustensiles",
+        "en": "Spice rack & utensil rail",
+        "ar": "حوامل التوابل وأدوات المطبخ"
+      },
+      "short": {
+        "fr": "Étagère murale fine pour épices et barre à crochets pour ustensiles.",
+        "en": "Slim wall shelf for spices and a hook rail for utensils.",
+        "ar": "رف جداري رفيع للتوابل وقضيب بخطافات لأدوات المطبخ."
+      },
+      "desc": {
+        "fr": "Étagère murale fine pour épices et barre à crochets pour ustensiles. Pièce en tôle découpée et pliée, dans la matière adaptée à l’usage : inox pour la cuisine et la salle de bain, acier ou aluminium pour l’auto. Dimensions et fixations sur mesure.",
+        "en": "Slim wall shelf for spices and a hook rail for utensils. Cut and folded sheet-metal part in the right material for the job: stainless steel for kitchens and bathrooms, steel or aluminium for vehicles. Size and fixings made to measure.",
+        "ar": "رف جداري رفيع للتوابل وقضيب بخطافات لأدوات المطبخ. قطعة من صفيح مقصوص ومثني بالمادة المناسبة للاستعمال: الإينوكس للمطبخ والحمام، والفولاذ أو الألومنيوم للسيارات. المقاسات والتثبيت حسب الطلب."
+      },
+      "materials": [
+        "inox304",
+        "inox316",
+        "alu"
+      ],
+      "defaults": {
+        "material": "inox304",
+        "thickness": 1.5,
+        "w": 500,
+        "h": 150
+      },
+      "dims": {
+        "editable": true,
+        "min": 38,
+        "max": 3000
+      },
+      "complexity": 2,
+      "holes": 4,
+      "bends": 2,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "3-5",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=sheet+metal+spice+rack"
+      ]
+    },
+    {
+      "id": "corbeille-fruits",
+      "category": "maison",
+      "shape": "tray",
+      "featured": false,
+      "name": {
+        "fr": "Corbeille à fruits géométrique",
+        "en": "Geometric fruit bowl",
+        "ar": "سلال الفواكه الهندسية"
+      },
+      "short": {
+        "fr": "Coupe ajourée obtenue par pliage d’une tôle découpée à plat.",
+        "en": "Patterned bowl made by folding a flat-cut sheet.",
+        "ar": "وعاء مخرم يصنع بثني صفيحة مقصوصة بشكل مسطح."
+      },
+      "desc": {
+        "fr": "Coupe ajourée obtenue par pliage d’une tôle découpée à plat. Pièce en tôle découpée et pliée, dans la matière adaptée à l’usage : inox pour la cuisine et la salle de bain, acier ou aluminium pour l’auto. Dimensions et fixations sur mesure.",
+        "en": "Patterned bowl made by folding a flat-cut sheet. Cut and folded sheet-metal part in the right material for the job: stainless steel for kitchens and bathrooms, steel or aluminium for vehicles. Size and fixings made to measure.",
+        "ar": "وعاء مخرم يصنع بثني صفيحة مقصوصة بشكل مسطح. قطعة من صفيح مقصوص ومثني بالمادة المناسبة للاستعمال: الإينوكس للمطبخ والحمام، والفولاذ أو الألومنيوم للسيارات. المقاسات والتثبيت حسب الطلب."
+      },
+      "materials": [
+        "inox304",
+        "laiton",
+        "cuivre",
+        "acier"
+      ],
+      "defaults": {
+        "material": "inox304",
+        "thickness": 1,
+        "w": 300,
+        "h": 300
+      },
+      "dims": {
+        "editable": true,
+        "min": 75,
+        "max": 3000
+      },
+      "complexity": 5,
+      "holes": 0,
+      "bends": 6,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "3-5",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=laser+cut+metal+fruit+bowl"
+      ]
+    },
+    {
+      "id": "porte-parapluies",
+      "category": "maison",
+      "shape": "lamp",
+      "featured": false,
+      "name": {
+        "fr": "Porte-parapluies",
+        "en": "Umbrella stand",
+        "ar": "حوامل المظلات"
+      },
+      "short": {
+        "fr": "Porte-parapluies ajouré pour l’entrée, avec bac de récupération.",
+        "en": "Patterned umbrella stand for the entrance, with drip tray.",
+        "ar": "حامل مظلات مخرم للمدخل مع صينية لتجميع الماء."
+      },
+      "desc": {
+        "fr": "Porte-parapluies ajouré pour l’entrée, avec bac de récupération. Pièce en tôle découpée et pliée, dans la matière adaptée à l’usage : inox pour la cuisine et la salle de bain, acier ou aluminium pour l’auto. Dimensions et fixations sur mesure.",
+        "en": "Patterned umbrella stand for the entrance, with drip tray. Cut and folded sheet-metal part in the right material for the job: stainless steel for kitchens and bathrooms, steel or aluminium for vehicles. Size and fixings made to measure.",
+        "ar": "حامل مظلات مخرم للمدخل مع صينية لتجميع الماء. قطعة من صفيح مقصوص ومثني بالمادة المناسبة للاستعمال: الإينوكس للمطبخ والحمام، والفولاذ أو الألومنيوم للسيارات. المقاسات والتثبيت حسب الطلب."
+      },
+      "materials": [
+        "acier",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 1,
+        "w": 300,
+        "h": 600
+      },
+      "dims": {
+        "editable": true,
+        "min": 75,
+        "max": 3000
+      },
+      "complexity": 4,
+      "holes": 2,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "3-5",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=laser+cut+umbrella+stand"
+      ]
+    },
+    {
+      "id": "support-seche-cheveux",
+      "category": "maison",
+      "shape": "bracket",
+      "featured": false,
+      "name": {
+        "fr": "Support sèche-cheveux & lisseur",
+        "en": "Hair dryer & styler holder",
+        "ar": "حوامل مجففات ومصففات الشعر"
+      },
+      "short": {
+        "fr": "Support mural inox pour salle de bain, salon de coiffure ou hôtel.",
+        "en": "Stainless wall holder for bathrooms, salons or hotels.",
+        "ar": "حامل جداري من الإينوكس للحمام أو صالون الحلاقة أو الفندق."
+      },
+      "desc": {
+        "fr": "Support mural inox pour salle de bain, salon de coiffure ou hôtel. Pièce en tôle découpée et pliée, dans la matière adaptée à l’usage : inox pour la cuisine et la salle de bain, acier ou aluminium pour l’auto. Dimensions et fixations sur mesure.",
+        "en": "Stainless wall holder for bathrooms, salons or hotels. Cut and folded sheet-metal part in the right material for the job: stainless steel for kitchens and bathrooms, steel or aluminium for vehicles. Size and fixings made to measure.",
+        "ar": "حامل جداري من الإينوكس للحمام أو صالون الحلاقة أو الفندق. قطعة من صفيح مقصوص ومثني بالمادة المناسبة للاستعمال: الإينوكس للمطبخ والحمام، والفولاذ أو الألومنيوم للسيارات. المقاسات والتثبيت حسب الطلب."
+      },
+      "materials": [
+        "inox304",
+        "acier"
+      ],
+      "defaults": {
+        "material": "inox304",
+        "thickness": 1.5,
+        "w": 150,
+        "h": 120
+      },
+      "dims": {
+        "editable": true,
+        "min": 30,
+        "max": 3000
+      },
+      "complexity": 2,
+      "holes": 2,
+      "bends": 2,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "3-5",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=metal+hair+dryer+holder"
+      ]
+    },
+    {
+      "id": "boite-cles",
+      "category": "maison",
+      "shape": "box",
+      "featured": false,
+      "name": {
+        "fr": "Boîte à clés murale",
+        "en": "Wall key cabinet",
+        "ar": "صناديق المفاتيح الجدارية"
+      },
+      "short": {
+        "fr": "Armoire à clés avec crochets numérotés, pour maison, agence ou hôtel.",
+        "en": "Key cabinet with numbered hooks for homes, agencies or hotels.",
+        "ar": "خزانة مفاتيح بخطافات مرقمة للبيت أو الوكالة أو الفندق."
+      },
+      "desc": {
+        "fr": "Armoire à clés avec crochets numérotés, pour maison, agence ou hôtel. Pièce en tôle découpée et pliée, dans la matière adaptée à l’usage : inox pour la cuisine et la salle de bain, acier ou aluminium pour l’auto. Dimensions et fixations sur mesure.",
+        "en": "Key cabinet with numbered hooks for homes, agencies or hotels. Cut and folded sheet-metal part in the right material for the job: stainless steel for kitchens and bathrooms, steel or aluminium for vehicles. Size and fixings made to measure.",
+        "ar": "خزانة مفاتيح بخطافات مرقمة للبيت أو الوكالة أو الفندق. قطعة من صفيح مقصوص ومثني بالمادة المناسبة للاستعمال: الإينوكس للمطبخ والحمام، والفولاذ أو الألومنيوم للسيارات. المقاسات والتثبيت حسب الطلب."
+      },
+      "materials": [
+        "acier",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 1,
+        "w": 300,
+        "h": 400
+      },
+      "dims": {
+        "editable": true,
+        "min": 75,
+        "max": 3000
+      },
+      "complexity": 2,
+      "holes": 4,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "4-6",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=metal+key+cabinet"
+      ]
+    },
+    {
+      "id": "panier-linge",
+      "category": "maison",
+      "shape": "box",
+      "featured": false,
+      "name": {
+        "fr": "Panier à linge perforé",
+        "en": "Perforated laundry basket",
+        "ar": "سلال الغسيل المثقبة"
+      },
+      "short": {
+        "fr": "Panier ventilé au motif perforé, avec poignées découpées.",
+        "en": "Ventilated basket with a perforated pattern and cut handles.",
+        "ar": "سلة مهواة بنقش مثقب ومقابض مقصوصة."
+      },
+      "desc": {
+        "fr": "Panier ventilé au motif perforé, avec poignées découpées. Pièce en tôle découpée et pliée, dans la matière adaptée à l’usage : inox pour la cuisine et la salle de bain, acier ou aluminium pour l’auto. Dimensions et fixations sur mesure.",
+        "en": "Ventilated basket with a perforated pattern and cut handles. Cut and folded sheet-metal part in the right material for the job: stainless steel for kitchens and bathrooms, steel or aluminium for vehicles. Size and fixings made to measure.",
+        "ar": "سلة مهواة بنقش مثقب ومقابض مقصوصة. قطعة من صفيح مقصوص ومثني بالمادة المناسبة للاستعمال: الإينوكس للمطبخ والحمام، والفولاذ أو الألومنيوم للسيارات. المقاسات والتثبيت حسب الطلب."
+      },
+      "materials": [
+        "acier",
+        "inox304",
+        "alu"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 1,
+        "w": 400,
+        "h": 600
+      },
+      "dims": {
+        "editable": true,
+        "min": 100,
+        "max": 3000
+      },
+      "complexity": 5,
+      "holes": 0,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "4-6",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=perforated+metal+laundry+basket"
+      ]
+    },
+    {
+      "id": "niche-animaux",
+      "category": "maison",
+      "shape": "box",
+      "featured": false,
+      "name": {
+        "fr": "Niche & abri pour animaux",
+        "en": "Pet house & shelter",
+        "ar": "بيوت الحيوانات الأليفة"
+      },
+      "short": {
+        "fr": "Niche moderne en tôle pliée, isolable et facile à nettoyer.",
+        "en": "Modern folded-metal pet house, can be insulated and is easy to clean.",
+        "ar": "بيت عصري من الصفيح المثني، قابل للعزل وسهل التنظيف."
+      },
+      "desc": {
+        "fr": "Niche moderne en tôle pliée, isolable et facile à nettoyer. Pièce en tôle découpée et pliée, dans la matière adaptée à l’usage : inox pour la cuisine et la salle de bain, acier ou aluminium pour l’auto. Dimensions et fixations sur mesure.",
+        "en": "Modern folded-metal pet house, can be insulated and is easy to clean. Cut and folded sheet-metal part in the right material for the job: stainless steel for kitchens and bathrooms, steel or aluminium for vehicles. Size and fixings made to measure.",
+        "ar": "بيت عصري من الصفيح المثني، قابل للعزل وسهل التنظيف. قطعة من صفيح مقصوص ومثني بالمادة المناسبة للاستعمال: الإينوكس للمطبخ والحمام، والفولاذ أو الألومنيوم للسيارات. المقاسات والتثبيت حسب الطلب."
+      },
+      "materials": [
+        "galva",
+        "acier"
+      ],
+      "defaults": {
+        "material": "galva",
+        "thickness": 1.5,
+        "w": 900,
+        "h": 700
+      },
+      "dims": {
+        "editable": true,
+        "min": 175,
+        "max": 3000
+      },
+      "complexity": 3,
+      "holes": 4,
+      "bends": 6,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "7-10",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=modern+metal+dog+house"
+      ]
+    },
+    {
+      "id": "rack-pneus",
+      "category": "maison",
+      "shape": "rack",
+      "featured": false,
+      "name": {
+        "fr": "Rack mural pour pneus",
+        "en": "Wall tyre rack",
+        "ar": "حوامل إطارات السيارات الجدارية"
+      },
+      "short": {
+        "fr": "Support mural pour stocker roues et pneus au garage.",
+        "en": "Wall rack to store wheels and tyres in the garage.",
+        "ar": "حامل جداري لتخزين العجلات والإطارات في المرآب."
+      },
+      "desc": {
+        "fr": "Support mural pour stocker roues et pneus au garage. Pièce en tôle découpée et pliée, dans la matière adaptée à l’usage : inox pour la cuisine et la salle de bain, acier ou aluminium pour l’auto. Dimensions et fixations sur mesure.",
+        "en": "Wall rack to store wheels and tyres in the garage. Cut and folded sheet-metal part in the right material for the job: stainless steel for kitchens and bathrooms, steel or aluminium for vehicles. Size and fixings made to measure.",
+        "ar": "حامل جداري لتخزين العجلات والإطارات في المرآب. قطعة من صفيح مقصوص ومثني بالمادة المناسبة للاستعمال: الإينوكس للمطبخ والحمام، والفولاذ أو الألومنيوم للسيارات. المقاسات والتثبيت حسب الطلب."
+      },
+      "materials": [
+        "acier",
+        "galva"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 3,
+        "w": 1000,
+        "h": 400
+      },
+      "dims": {
+        "editable": true,
+        "min": 100,
+        "max": 3000
+      },
+      "complexity": 1.5,
+      "holes": 6,
+      "bends": 2,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "4-6",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=wall+mounted+tire+rack"
+      ]
+    },
+    {
+      "id": "coffre-expedition",
+      "category": "maison",
+      "shape": "box",
+      "featured": false,
+      "name": {
+        "fr": "Coffre de rangement 4x4 & expédition",
+        "en": "Overland storage box",
+        "ar": "صناديق معدات الرحلات والرالي"
+      },
+      "short": {
+        "fr": "Coffre aluminium étanche pour 4x4, rallye et voyages.",
+        "en": "Weatherproof aluminium box for 4x4s, rallies and road trips.",
+        "ar": "صندوق ألومنيوم مقاوم للعوامل الجوية لسيارات الدفع الرباعي والرالي والرحلات."
+      },
+      "desc": {
+        "fr": "Coffre aluminium étanche pour 4x4, rallye et voyages. Pièce en tôle découpée et pliée, dans la matière adaptée à l’usage : inox pour la cuisine et la salle de bain, acier ou aluminium pour l’auto. Dimensions et fixations sur mesure.",
+        "en": "Weatherproof aluminium box for 4x4s, rallies and road trips. Cut and folded sheet-metal part in the right material for the job: stainless steel for kitchens and bathrooms, steel or aluminium for vehicles. Size and fixings made to measure.",
+        "ar": "صندوق ألومنيوم مقاوم للعوامل الجوية لسيارات الدفع الرباعي والرالي والرحلات. قطعة من صفيح مقصوص ومثني بالمادة المناسبة للاستعمال: الإينوكس للمطبخ والحمام، والفولاذ أو الألومنيوم للسيارات. المقاسات والتثبيت حسب الطلب."
+      },
+      "materials": [
+        "alu"
+      ],
+      "defaults": {
+        "material": "alu",
+        "thickness": 2,
+        "w": 800,
+        "h": 400
+      },
+      "dims": {
+        "editable": true,
+        "min": 100,
+        "max": 3000
+      },
+      "complexity": 2,
+      "holes": 6,
+      "bends": 6,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "7-10",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=aluminum+storage+box+overland"
+      ]
+    },
+    {
+      "id": "facade-commandes",
+      "category": "maison",
+      "shape": "plate",
+      "featured": false,
+      "name": {
+        "fr": "Façade de tableau de commande",
+        "en": "Switch & control panel",
+        "ar": "لوحات المفاتيح وأجهزة التحكم"
+      },
+      "short": {
+        "fr": "Plaque percée pour interrupteurs, boutons et voyants : auto, arcade, armoire électrique.",
+        "en": "Drilled plate for switches, buttons and lights: vehicles, arcade, electrical cabinets.",
+        "ar": "لوحة مثقوبة للمفاتيح والأزرار والمؤشرات: السيارات والألعاب والخزائن الكهربائية."
+      },
+      "desc": {
+        "fr": "Plaque percée pour interrupteurs, boutons et voyants : auto, arcade, armoire électrique. Pièce en tôle découpée et pliée, dans la matière adaptée à l’usage : inox pour la cuisine et la salle de bain, acier ou aluminium pour l’auto. Dimensions et fixations sur mesure.",
+        "en": "Drilled plate for switches, buttons and lights: vehicles, arcade, electrical cabinets. Cut and folded sheet-metal part in the right material for the job: stainless steel for kitchens and bathrooms, steel or aluminium for vehicles. Size and fixings made to measure.",
+        "ar": "لوحة مثقوبة للمفاتيح والأزرار والمؤشرات: السيارات والألعاب والخزائن الكهربائية. قطعة من صفيح مقصوص ومثني بالمادة المناسبة للاستعمال: الإينوكس للمطبخ والحمام، والفولاذ أو الألومنيوم للسيارات. المقاسات والتثبيت حسب الطلب."
+      },
+      "materials": [
+        "alu",
+        "inox304",
+        "acier"
+      ],
+      "defaults": {
+        "material": "alu",
+        "thickness": 2,
+        "w": 250,
+        "h": 150
+      },
+      "dims": {
+        "editable": true,
+        "min": 38,
+        "max": 3000
+      },
+      "complexity": 3,
+      "holes": 8,
+      "bends": 0,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "3-5",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=laser+cut+switch+panel"
+      ]
+    },
+    {
+      "id": "sechoir-mural",
+      "category": "maison",
+      "shape": "rack",
+      "featured": false,
+      "name": {
+        "fr": "Séchoir à linge mural rabattable",
+        "en": "Fold-down wall drying rack",
+        "ar": "مجففات ملابس جدارية قابلة للطي"
+      },
+      "short": {
+        "fr": "Séchoir fixé au mur qui se replie à plat quand il ne sert pas.",
+        "en": "Wall-mounted drying rack that folds flat when not in use.",
+        "ar": "مجفف يثبت على الجدار ويطوى بشكل مسطح عند عدم الاستعمال."
+      },
+      "desc": {
+        "fr": "Séchoir fixé au mur qui se replie à plat quand il ne sert pas. Pièce en tôle découpée et pliée, dans la matière adaptée à l’usage : inox pour la cuisine et la salle de bain, acier ou aluminium pour l’auto. Dimensions et fixations sur mesure.",
+        "en": "Wall-mounted drying rack that folds flat when not in use. Cut and folded sheet-metal part in the right material for the job: stainless steel for kitchens and bathrooms, steel or aluminium for vehicles. Size and fixings made to measure.",
+        "ar": "مجفف يثبت على الجدار ويطوى بشكل مسطح عند عدم الاستعمال. قطعة من صفيح مقصوص ومثني بالمادة المناسبة للاستعمال: الإينوكس للمطبخ والحمام، والفولاذ أو الألومنيوم للسيارات. المقاسات والتثبيت حسب الطلب."
+      },
+      "materials": [
+        "inox304",
+        "alu"
+      ],
+      "defaults": {
+        "material": "inox304",
+        "thickness": 1.5,
+        "w": 800,
+        "h": 500
+      },
+      "dims": {
+        "editable": true,
+        "min": 125,
+        "max": 3000
+      },
+      "complexity": 3,
+      "holes": 4,
+      "bends": 4,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "4-6",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=fold+down+metal+laundry+rack"
+      ]
+    },
+    {
+      "id": "support-planches",
+      "category": "maison",
+      "shape": "bracket",
+      "featured": false,
+      "name": {
+        "fr": "Support mural skate & surf",
+        "en": "Skateboard & surfboard wall rack",
+        "ar": "حوامل ألواح التزلج وركوب الأمواج"
+      },
+      "short": {
+        "fr": "Supports muraux pour exposer et ranger skates et planches de surf.",
+        "en": "Wall brackets to display and store skateboards and surfboards.",
+        "ar": "حوامل جدارية لعرض وتخزين ألواح التزلج وركوب الأمواج."
+      },
+      "desc": {
+        "fr": "Supports muraux pour exposer et ranger skates et planches de surf. Pièce en tôle découpée et pliée, dans la matière adaptée à l’usage : inox pour la cuisine et la salle de bain, acier ou aluminium pour l’auto. Dimensions et fixations sur mesure.",
+        "en": "Wall brackets to display and store skateboards and surfboards. Cut and folded sheet-metal part in the right material for the job: stainless steel for kitchens and bathrooms, steel or aluminium for vehicles. Size and fixings made to measure.",
+        "ar": "حوامل جدارية لعرض وتخزين ألواح التزلج وركوب الأمواج. قطعة من صفيح مقصوص ومثني بالمادة المناسبة للاستعمال: الإينوكس للمطبخ والحمام، والفولاذ أو الألومنيوم للسيارات. المقاسات والتثبيت حسب الطلب."
+      },
+      "materials": [
+        "acier",
+        "alu",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 3,
+        "w": 400,
+        "h": 200
+      },
+      "dims": {
+        "editable": true,
+        "min": 50,
+        "max": 3000
+      },
+      "complexity": 2,
+      "holes": 4,
+      "bends": 2,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "3-5",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=wall+mounted+surfboard+rack"
+      ]
+    },
+    {
+      "id": "lettres-logo",
+      "category": "signaletique",
+      "shape": "letters",
+      "featured": false,
+      "name": {
+        "fr": "Lettres & logo découpés",
+        "en": "Cut-out letters & logo",
+        "ar": "حروف وشعار مقطوعة"
+      },
+      "short": {
+        "fr": "Enseigne en lettres détachées pour façade ou accueil.",
+        "en": "Individual letter sign for façades or reception.",
+        "ar": "لافتة بحروف منفصلة للواجهة أو الاستقبال."
+      },
+      "desc": {
+        "fr": "Lettres individuelles et logos découpés au laser pour enseignes de magasin, bureaux et événements. Indiquez votre texte ; envoyez votre logo (SVG, DXF, PDF) sur WhatsApp.",
+        "en": "Individual laser-cut letters and logos for shop signs, offices and events. Enter your text; send your logo (SVG, DXF, PDF) on WhatsApp.",
+        "ar": "حروف وشعارات مقطوعة بالليزر للافتات المحلات والمكاتب والمناسبات. اكتب النص وأرسل شعارك (SVG، DXF، PDF) عبر واتساب."
+      },
+      "materials": [
+        "acier",
+        "inox304",
+        "alu",
+        "laiton"
+      ],
+      "defaults": {
+        "material": "inox304",
+        "thickness": 2,
+        "w": 800,
+        "h": 200
+      },
+      "dims": {
+        "editable": true,
+        "min": 100,
+        "max": 3000
+      },
+      "complexity": 6,
+      "holes": 8,
+      "bends": 0,
+      "threads": 0,
+      "customText": true,
+      "allowThread": false,
+      "leadTime": "5-8",
+      "priceFactor": 1.0
+    },
+    {
+      "id": "plaque-numero",
+      "category": "signaletique",
+      "shape": "sign",
+      "featured": true,
+      "name": {
+        "fr": "Plaque numéro & nom de maison",
+        "en": "House number & name plate",
+        "ar": "أرقام وأسماء المنازل"
+      },
+      "short": {
+        "fr": "Numéro ou nom découpé au laser, effet ajouré.",
+        "en": "Laser-cut number or name, open-work effect.",
+        "ar": "رقم أو اسم مقطوع بالليزر بتأثير مفرغ."
+      },
+      "desc": {
+        "fr": "Plaque personnalisée avec votre numéro, nom de villa ou texte découpé à jour. Parfaite en corten ou acier noir mat. Livrée avec trous de fixation.",
+        "en": "Personalised plate with your number, villa name or text cut through. Perfect in Corten or matte black steel. Supplied with fixing holes.",
+        "ar": "لوحة مخصصة برقمك أو اسم الفيلا أو أي نص مقطوع. مثالية بفولاذ كورتن أو الأسود المطفي. مع ثقوب التثبيت."
+      },
+      "materials": [
+        "corten",
+        "acier",
+        "inox304",
+        "laiton"
+      ],
+      "defaults": {
+        "material": "corten",
+        "thickness": 2,
+        "w": 400,
+        "h": 200
+      },
+      "dims": {
+        "editable": true,
+        "min": 100,
+        "max": 1200
+      },
+      "complexity": 3.5,
+      "holes": 4,
+      "bends": 0,
+      "threads": 0,
+      "customText": true,
+      "allowThread": false,
+      "leadTime": "4-6",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=laser+cut+house+number+metal"
+      ]
+    },
+    {
+      "id": "enseigne-magasin",
+      "category": "signaletique",
+      "shape": "sign",
+      "featured": false,
+      "name": {
+        "fr": "Enseigne & panneau directionnel",
+        "en": "Shop sign & wayfinding panel",
+        "ar": "لوحات إعلانية وتوجيهية للمحلات"
+      },
+      "short": {
+        "fr": "Enseigne découpée au nom de votre commerce, ou panneaux d’orientation.",
+        "en": "Sign cut with your business name, or wayfinding panels.",
+        "ar": "لافتة مقصوصة باسم محلك أو لوحات توجيهية."
+      },
+      "desc": {
+        "fr": "Enseigne découpée au nom de votre commerce, ou panneaux d’orientation. Tôle découpée au laser et pliée pour une structure rigide et légère. Perçages, fentes et dimensions adaptés à votre espace et à votre matériel.",
+        "en": "Sign cut with your business name, or wayfinding panels. Laser-cut and folded sheet metal for a stiff, light structure. Holes, slots and dimensions adapted to your space and equipment.",
+        "ar": "لافتة مقصوصة باسم محلك أو لوحات توجيهية. صفيح مقصوص بالليزر ومثني لهيكل متين وخفيف. الثقوب والفتحات والمقاسات مكيفة مع مساحتك ومعداتك."
+      },
+      "materials": [
+        "acier",
+        "inox304",
+        "alu",
+        "corten"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 2,
+        "w": 1000,
+        "h": 400
+      },
+      "dims": {
+        "editable": true,
+        "min": 100,
+        "max": 3000
+      },
+      "complexity": 6,
+      "holes": 4,
+      "bends": 0,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "5-8",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=laser+cut+metal+sign"
+      ],
+      "customText": true
+    },
+    {
+      "id": "equerre-renfort",
+      "category": "industrie",
+      "shape": "bracket",
+      "featured": true,
+      "name": {
+        "fr": "Équerre de renfort pliée",
+        "en": "Bent reinforcement bracket",
+        "ar": "زاوية تقوية مثنية"
+      },
+      "short": {
+        "fr": "Équerre 90° percée, idéale pour fixations et charpente.",
+        "en": "Drilled 90° bracket, ideal for fastening and framing.",
+        "ar": "زاوية 90° مثقوبة، مثالية للتثبيت والهياكل."
+      },
+      "desc": {
+        "fr": "Équerre découpée au laser puis pliée à 90° sur presse plieuse CNC. Livrée avec 4 trous de fixation. Dimensions, matière et épaisseur entièrement configurables.",
+        "en": "Laser-cut bracket bent at 90° on a CNC press brake. Supplied with 4 mounting holes. Size, material and thickness fully configurable.",
+        "ar": "زاوية مقطوعة بالليزر ومثنية بزاوية 90° على مكبس CNC، مع 4 ثقوب للتثبيت. المقاسات والمادة والسماكة قابلة للتخصيص بالكامل."
+      },
+      "materials": [
+        "acier",
+        "galva",
+        "inox304",
+        "alu"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 3,
+        "w": 120,
+        "h": 60
+      },
+      "dims": {
+        "editable": true,
+        "min": 20,
+        "max": 1000
+      },
+      "complexity": 1.3,
+      "holes": 4,
+      "bends": 1,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "3-5",
+      "priceFactor": 1.0
+    },
+    {
+      "id": "platine-fixation",
+      "category": "industrie",
+      "shape": "plate",
+      "featured": false,
+      "name": {
+        "fr": "Platine de fixation",
+        "en": "Base plate",
+        "ar": "صفيحة تثبيت"
+      },
+      "short": {
+        "fr": "Platine carrée 4 trous pour poteaux et ancrages.",
+        "en": "Square 4-hole plate for posts and anchors.",
+        "ar": "صفيحة مربعة بـ4 ثقوب للأعمدة والتثبيت."
+      },
+      "desc": {
+        "fr": "Platine d'ancrage pour poteaux métalliques, garde-corps et structures. Trous aux coins pour tiges filetées. Galvanisation ou peinture en option.",
+        "en": "Anchor plate for steel posts, railings and structures. Corner holes for threaded rods. Galvanizing or painting optional.",
+        "ar": "صفيحة تثبيت للأعمدة المعدنية والدرابزين والهياكل. ثقوب في الزوايا للقضبان الملولبة. الجلفنة أو الطلاء اختياري."
+      },
+      "materials": [
+        "acier",
+        "galva",
+        "inox304"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 8,
+        "w": 200,
+        "h": 200
+      },
+      "dims": {
+        "editable": true,
+        "min": 50,
+        "max": 1500
+      },
+      "complexity": 1.0,
+      "holes": 4,
+      "bends": 0,
+      "threads": 0,
+      "allowThread": false,
+      "leadTime": "2-4",
+      "priceFactor": 1.0
+    },
+    {
+      "id": "bride-ronde",
+      "category": "industrie",
+      "shape": "flange",
+      "featured": false,
+      "name": {
+        "fr": "Bride ronde percée",
+        "en": "Drilled round flange",
+        "ar": "شفة دائرية مثقوبة"
+      },
+      "short": {
+        "fr": "Bride circulaire avec alésage central et 6 trous.",
+        "en": "Circular flange with centre bore and 6 holes.",
+        "ar": "شفة دائرية بفتحة مركزية و6 ثقوب."
+      },
+      "desc": {
+        "fr": "Bride pour raccordement de tuyauterie ou support d'axe. Diamètre extérieur configurable, alésage central et couronne de 6 perçages.",
+        "en": "Flange for pipe connection or shaft support. Configurable outer diameter, centre bore and a ring of 6 holes.",
+        "ar": "شفة لربط الأنابيب أو دعم المحاور. القطر الخارجي قابل للتخصيص مع فتحة مركزية و6 ثقوب."
+      },
+      "materials": [
+        "acier",
+        "inox304",
+        "inox316",
+        "alu"
+      ],
+      "defaults": {
+        "material": "inox304",
+        "thickness": 6,
+        "w": 160,
+        "h": 160
+      },
+      "dims": {
+        "editable": true,
+        "min": 40,
+        "max": 1000,
+        "square": true
+      },
+      "complexity": 1.15,
+      "holes": 7,
+      "bends": 0,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "3-5",
+      "priceFactor": 1.0
+    },
+    {
+      "id": "boitier-electrique",
+      "category": "industrie",
+      "shape": "box",
+      "featured": false,
+      "name": {
+        "fr": "Boîtier / capot en tôle pliée",
+        "en": "Bent sheet enclosure / cover",
+        "ar": "علبة / غطاء من الصفيح المثني"
+      },
+      "short": {
+        "fr": "Capot en U avec trous de ventilation et taraudages.",
+        "en": "U-shaped cover with vent holes and tapped holes.",
+        "ar": "غطاء على شكل U مع فتحات تهوية وثقوب ملولبة."
+      },
+      "desc": {
+        "fr": "Capot de protection pour armoire électrique ou machine. Découpe des fentes d'aération, 4 plis et taraudages M5 pour la fermeture.",
+        "en": "Protective cover for electrical cabinets or machines. Ventilation slots, 4 bends and M5 tapped holes for closing.",
+        "ar": "غطاء حماية لخزائن الكهرباء أو الآلات. فتحات تهوية و4 ثنيات وثقوب ملولبة M5 للإغلاق."
+      },
+      "materials": [
+        "galva",
+        "acier",
+        "inox304",
+        "alu"
+      ],
+      "defaults": {
+        "material": "galva",
+        "thickness": 1.5,
+        "w": 400,
+        "h": 300
+      },
+      "dims": {
+        "editable": true,
+        "min": 100,
+        "max": 1500
+      },
+      "complexity": 2.2,
+      "holes": 10,
+      "bends": 4,
+      "threads": 4,
+      "allowThread": true,
+      "leadTime": "5-7",
+      "priceFactor": 1.0
+    },
+    {
+      "id": "carter-machine",
+      "category": "industrie",
+      "shape": "box",
+      "featured": false,
+      "name": {
+        "fr": "Carter & protection de machine",
+        "en": "Machine guard & enclosure",
+        "ar": "حواجز وأغطية حماية الآلات"
+      },
+      "short": {
+        "fr": "Carters pliés et grilles de protection pour machines et convoyeurs.",
+        "en": "Folded guards and safety grilles for machines and conveyors.",
+        "ar": "أغطية مثنية وشبكات أمان للآلات والسيور الناقلة."
+      },
+      "desc": {
+        "fr": "Carters pliés et grilles de protection pour machines et convoyeurs. Tôle découpée au laser et pliée pour une structure rigide et légère. Perçages, fentes et dimensions adaptés à votre espace et à votre matériel.",
+        "en": "Folded guards and safety grilles for machines and conveyors. Laser-cut and folded sheet metal for a stiff, light structure. Holes, slots and dimensions adapted to your space and equipment.",
+        "ar": "أغطية مثنية وشبكات أمان للآلات والسيور الناقلة. صفيح مقصوص بالليزر ومثني لهيكل متين وخفيف. الثقوب والفتحات والمقاسات مكيفة مع مساحتك ومعداتك."
+      },
+      "materials": [
+        "acier",
+        "galva",
+        "alu"
+      ],
+      "defaults": {
+        "material": "acier",
+        "thickness": 2,
+        "w": 1000,
+        "h": 800
+      },
+      "dims": {
+        "editable": true,
+        "min": 200,
+        "max": 3000
+      },
+      "complexity": 3,
+      "holes": 8,
+      "bends": 6,
+      "threads": 0,
+      "allowThread": true,
+      "leadTime": "7-10",
+      "priceFactor": 1.0,
+      "inspiration": [
+        "https://www.pinterest.com/search/pins/?q=sheet+metal+machine+enclosure"
+      ]
+    }
+  ]
+}
